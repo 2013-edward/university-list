@@ -6,7 +6,6 @@
   "국민대학교": "전화번호 필요",
   "한국과학기술원": "합격자 조회가 이메일/수험번호+비밀번호 로그인이라 자동 조회하지 않음 — Early Admission(창의도전·학교장추천) 최종 발표 중: https://univapply.kaist.ac.kr/univ_result/",
   "중앙대학교": "보안문자(CAPTCHA) 입력 필요",
-  "가톨릭대학교": "자동 조회 설정 없음 (부산가톨릭대와 구분) — 발표 페이지가 나오면 알려 주세요",
   "호원대학교": "주민등록번호 뒤 7자리가 필요해 자동 조회하지 않음 — 수시모집 합격자 조회 화면에서 직접 확인",
   "청운대학교": "지원자 휴대폰 번호가 필요해 자동 조회하지 않음 — 수시모집 합격자 발표 화면(https://trs02.uwayapply.com/0383K6BK4D6G000000OOO3)에서 직접 확인",
   "한국예술종합학교": "합격여부 확인에 주민번호 뒤 4자리가 필요해 자동 조회하지 않음 — 한예종 입학정보 '합격여부확인'에서 직접 확인",
@@ -5974,7 +5973,12 @@
      "exam_no": "ExamNo",
      "birth6": "SSN1"
     },
-    "const_params": {}
+    "const_params": {
+     "_except": "교과면접,특성화고,기초생활,차상위,한부모,장애인,종합",
+     "_stage": "final",
+     "_alt": "mokwon2",
+     "_recheck_before": "2026-11-30 07:59"
+    }
    },
    "verdict_rules": [
     {
@@ -14052,7 +14056,9 @@
     },
     "const_params": {
      "_only": "DKU인재,SW인재,창업인재",
-     "_stage": "1"
+     "_stage": "1",
+     "_alt": "dankook2",
+     "_recheck_before": "2026-11-30 07:59"
     }
    },
    "verdict_rules": [
@@ -14156,7 +14162,9 @@
     },
     "const_params": {
      "_only": "DKU인재,지역의료,농어촌",
-     "_stage": "1"
+     "_stage": "1",
+     "_alt": "dankook_c2",
+     "_recheck_before": "2026-11-30 07:59"
     }
    },
    "verdict_rules": [
@@ -16455,6 +16463,452 @@
      "text": null,
      "pattern": "1\\s*단계\\s*(?:전형\\s*)?합격(?!자)|합격하였|합격하셨|합격을\\s*(?:진심으로\\s*)?축하",
      "result": "pass",
+     "capture": false
+    }
+   ]
+  },
+  "dankook2": {
+   "univ_id": "dankook2",
+   "name": "단국대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C1FCBEDF9D424AC39BEBEA8262E8F4DA",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "실기우수자",
+     "_stage": "final",
+     "_alt_of": "dankook",
+     "_recheck_before": "2026-11-30 07:59"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "dankook_c2": {
+   "univ_id": "dankook_c2",
+   "name": "단국대학교(천안)",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=297B3386554F4CB3A777658687F67F34",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "실기우수자,체육특기자",
+     "_stage": "final",
+     "_alt_of": "dankook_c",
+     "_recheck_before": "2026-11-30 07:59"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "mokwon2": {
+   "univ_id": "mokwon2",
+   "name": "목원대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=AAEC214406DA4EEC90DE07F73B9B938B",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "교과면접,특성화고,기초생활,차상위,한부모,장애인,종합,농어촌",
+     "_stage": "final",
+     "_alt_of": "mokwon",
+     "_recheck_before": "2026-11-30 07:59"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "catholic": {
+   "univ_id": "catholic",
+   "name": "가톨릭대학교",
+   "aliases": [
+    "가톨릭대",
+    "가톨릭대학교(성심)",
+    "가톨릭대학교 성심교정"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9DB563D7E51C4C3895C30B3882FACC1E",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "잠재능력우수자면접,잠재능력우수자(면접),잠재능력우수자 면접,학교장추천,가톨릭지도자,장애인",
+     "_except": "신학,약학",
+     "_stage": "1",
+     "_alt": "catholic2",
+     "_recheck_before": "2026-11-30 07:59"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "catholic2": {
+   "univ_id": "catholic2",
+   "name": "가톨릭대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=4B91B8BCF4C64916B00ABB9A9B0B665F",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "잠재능력우수자서류,잠재능력우수자(서류),잠재능력우수자 서류,기회균형,농어촌,특성화고,실기우수자",
+     "_except": "신학,약학",
+     "_stage": "final",
+     "_alt_of": "catholic",
+     "_recheck_before": "2026-11-30 07:59"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
      "capture": false
     }
    ]

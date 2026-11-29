@@ -89,7 +89,14 @@
   "호서대학교": "https://intro2.uway.com/hoseo/",
   "선문대학교": "https://ilove.sunmoon.ac.kr/",
   "서울여자대학교": "https://admission.swu.ac.kr/bbs/board.php?bo_table=notice&sca=수시",
-  "가톨릭대학교": "https://ipsi.catholic.ac.kr/"
+  "가톨릭대학교": "https://ipsi.catholic.ac.kr/",
+  "단국대학교(천안)": "https://ipsi.dankook.ac.kr/",
+  "상명대학교(천안)": "https://admission.smu.ac.kr/",
+  "한양대학교ERICA캠퍼스": "https://goerica.hanyang.ac.kr/",
+  "목원대학교": "https://www.mokwon.ac.kr/",
+  "상지대학교": "https://www.sangji.ac.kr/",
+  "제주대학교": "https://www.jejunu.ac.kr/",
+  "한국과학기술원": "https://admission.kaist.ac.kr/undergraduate/"
  },
  "seen": {
   "건국대학교": {
@@ -128,10 +135,13 @@
    "수시 합격자 발표": "https://r4-pass04.mncapro.com/nsu_v8/pass/pass.php?CODE=QmN6YWtqU0YvdTBobGhMamE3c21xTVZyeml5RitRV1BESmVyR1JLa0dOQT0="
   },
   "단국대학교": {
-   "[죽전] 학생부종합 1단계": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B687ECFBB4734AD984C9EAB364D3453B"
+   "[죽전] 학생부종합 1단계(DKU인재·SW인재·창업인재)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9D4D0D1893364490A1387F810C2D7379",
+   "[죽전] 실기우수자 최초합격": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C1FCBEDF9D424AC39BEBEA8262E8F4DA",
+   "합격자 발표 모음": "https://ipsisp.dankook.ac.kr/ipsi/2027/balpyo_common_index/pass_lastc_dku.html"
   },
   "단국대학교(천안)": {
-   "[천안] 학생부종합 1단계": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0D2F98D1FBE44CA3A7656813C88B6438"
+   "[천안] 학생부종합 1단계(의학·약학계열, 문예창작)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=50F4339D4838427981C64D4BE11C9F35",
+   "[천안] 실기우수자·체육특기자 최초합격": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=297B3386554F4CB3A777658687F67F34"
   },
   "대구교육대학교": {
    "합격자 조회": "https://trs03.uwayapply.com/052LJOBV2571LO8000UIT2/login"
@@ -281,7 +291,8 @@
   },
   "중앙대학교": {
    "실기/실적(특기형) 최초합격": "https://campus.cau.ac.kr/uih/UihCon40_New.jsp?e_gubun=81DAB3BF3149074EAFCAA4A925B5386E",
-   "실기/실적(실기형) 최초합격": "https://campus.cau.ac.kr/uih/UihCon40_New.jsp?e_gubun=33FF4BE89E836B38DD10B96AD3304B58"
+   "실기/실적(실기형) 최초합격": "https://campus.cau.ac.kr/uih/UihCon40_New.jsp?e_gubun=33FF4BE89E836B38DD10B96AD3304B58",
+   "학생부종합 1단계(공지)": "https://admission.cau.ac.kr/main.do"
   },
   "국립한국해양대학교": {
    "지역인재 1단계": "https://trs03.uwayapply.com/052HJOBV2572QF80001GKC/login"
@@ -333,6 +344,26 @@
   },
   "한림성심대학교": {
    "수시1차 합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=7318B2B3D0"
+  },
+  "가톨릭대학교": {
+   "학생부종합 1단계(신학과 제외)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9DB563D7E51C4C3895C30B3882FACC1E",
+   "최초합격(잠재능력우수자서류·기회균형·농어촌·특성화고·실기우수자 등)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=4B91B8BCF4C64916B00ABB9A9B0B665F"
+  },
+  "목원대학교": {
+   "수시 합격자 발표(교과·지역인재·사회적배려자·실기)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=273E9E89F50442E69D02D9D0E9BA91B5",
+   "수시 합격자 발표(교과면접·학생부종합 등)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=AAEC214406DA4EEC90DE07F73B9B938B"
+  },
+  "아주대학교": {
+   "학생부종합 1단계 (1차 11.17 / 2차 12.12)": "https://apply.ajou.ac.kr/exm/findExmSchedule.action?exmLink.examYy=2027&exmLink.collFg=U1401097&exmLink.scheCd=U1403B11"
+  },
+  "제주대학교": {
+   "학생부종합 1단계 (11.13~12.4)": "https://tis.jejunu.ac.kr/result_pass.do?method=main&p1=20&p2=1"
+  },
+  "상지대학교": {
+   "수시 합격자 발표(한의예·간호 제외)": "https://trs02.uwayapply.com/052QJOBV2578S77VVUQ7JO/"
+  },
+  "포항공과대학교": {
+   "1단계 합격자(11.20)": "https://adm-u.postech.ac.kr/entrance-exam/pass/"
   }
  }
 }
