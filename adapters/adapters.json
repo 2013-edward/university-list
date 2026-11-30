@@ -16974,6 +16974,71 @@
      "capture": false
     }
    ]
+  },
+  "skku": {
+   "univ_id": "skku",
+   "name": "성균관대학교",
+   "aliases": [
+    "성균관대",
+    "성대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=351&langGb=1&acsTkGb=",
+    "method": "POST",
+    "action_url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do",
+    "fields": {
+     "exam_no": "suhumNo",
+     "name": "korName",
+     "birth6": "birthday"
+    },
+    "const_params": {
+     "method": "selectUsrInfo",
+     "iphakYear": "2027",
+     "mojipGb": "351",
+     "langGb": "1",
+     "_only": "성균인재,과학인재,특기자,실기",
+     "_stage": "final"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:정보|자료|지원자|수험생)가?\\s*없|조회된\\s*(?:정보|내역|자료|데이터)이?가?\\s*없|대상자가\\s*아닙|정확하게\\s*입력|존재하지\\s*않",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "(?:충원\\s*)?(?:예비|후보)\\s*(?:번호|순위|순번)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "불합격|아쉽게도|합격자\\s*명단에\\s*없",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하(?:였|셨)|최초\\s*합격(?!자)|합격\\s*여부\\s*[:：]?\\s*합격",
+     "result": "pass",
+     "capture": false
+    }
+   ]
   }
  }
 }

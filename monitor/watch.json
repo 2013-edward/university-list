@@ -97,7 +97,8 @@
   "상지대학교": "https://www.sangji.ac.kr/",
   "제주대학교": "https://www.jejunu.ac.kr/",
   "한국과학기술원": "https://admission.kaist.ac.kr/undergraduate/",
-  "신한대학교": "https://ipsi.shinhan.ac.kr/"
+  "신한대학교": "https://ipsi.shinhan.ac.kr/",
+  "성균관대학교": "https://admission.skku.edu/admission/html/rolling/notice.html"
  },
  "seen": {
   "건국대학교": {
@@ -369,6 +370,9 @@
   },
   "신한대학교": {
    "수시 1·2차 합격자 발표(교과·실기·실적)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=E842F68391"
+  },
+  "성균관대학교": {
+   "학생부종합(성균인재/과학인재)·실기/실적 최초합격자 발표": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59552"
   }
  }
 }
