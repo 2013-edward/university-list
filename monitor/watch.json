@@ -98,7 +98,23 @@
   "제주대학교": "https://www.jejunu.ac.kr/",
   "한국과학기술원": "https://admission.kaist.ac.kr/undergraduate/",
   "신한대학교": "https://ipsi.shinhan.ac.kr/",
-  "성균관대학교": "https://admission.skku.edu/admission/html/rolling/notice.html"
+  "성균관대학교": "https://admission.skku.edu/admission/html/rolling/notice.html",
+  "부산대학교": "https://go.pusan.ac.kr/college_2016/main/main.asp",
+  "을지대학교": "https://admission.eulji.ac.kr/",
+  "울산대학교": "https://iphak.ulsan.ac.kr/main",
+  "한경국립대학교": "https://ipsi.hknu.ac.kr/",
+  "대진대학교": "https://admission.daejin.ac.kr/main.do",
+  "동아대학교": "https://ent.donga.ac.kr/admission/html/rolling/submain.asp",
+  "한남대학교": "https://ibsi.hannam.ac.kr/adms5/intro/index.asp",
+  "동국대학교(경주)": "https://ipsi.dongguk.ac.kr/main",
+  "원광대학교": "https://ipsi.wku.ac.kr/",
+  "공주대학교": "https://ipsi.kongju.ac.kr/kor",
+  "한밭대학교": "https://www.hanbat.ac.kr/admission/",
+  "부산교육대학교": "https://www.bnue.ac.kr/",
+  "경인교육대학교": "https://www.ginue.ac.kr/ipsi/Main.do",
+  "한국공학대학교": "https://iphak.tukorea.ac.kr/main.htm",
+  "충북대학교": "https://ipsi.chungbuk.ac.kr/kor/bbs/BBSMSTR_000000000001/lst.do",
+  "나사렛대학교": "https://ipsi.kornu.ac.kr/ipsi/index.do"
  },
  "seen": {
   "건국대학교": {
