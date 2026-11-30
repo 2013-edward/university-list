@@ -1495,9 +1495,16 @@
      "birth6": "D_RRNUM"
     },
     "const_params": {
-     "D_SEARCH_TITLE": "2027학년도 수시 학생부종합 1단계 합격자 발표",
-     "_only": "종합,학종",
-     "_stage": "1"
+     "_browser": "1",
+     "_b_js": "document.addEventListener('DOMContentLoaded',function(){var r=document.querySelector('input[name=D_SEARCH_TITLE]');if(r){r.checked=true;}});",
+     "_b_fill": "#examinee_nm=name,#examinee_no=exam_no,#rrnum=birth6",
+     "_b_click": "#login",
+     "_b_done": "불합격|합격(?!자)|일치하는|없습니다|기간이",
+     "_b_wait_ms": "20000",
+     "_b_track_re": "(?m)^\\s*(?:지원\\s*)?전형(?:명|구분)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
+     "_b_dept_re": "(?m)^\\s*(?:모집단위|지원학과|학과|학부\\(과\\))(?:명)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
+     "_stage": "1",
+     "_recheck_before": "2026-11-30 14:40"
     }
    },
    "verdict_rules": [
