@@ -96,7 +96,8 @@
   "목원대학교": "https://www.mokwon.ac.kr/",
   "상지대학교": "https://www.sangji.ac.kr/",
   "제주대학교": "https://www.jejunu.ac.kr/",
-  "한국과학기술원": "https://admission.kaist.ac.kr/undergraduate/"
+  "한국과학기술원": "https://admission.kaist.ac.kr/undergraduate/",
+  "신한대학교": "https://ipsi.shinhan.ac.kr/"
  },
  "seen": {
   "건국대학교": {
@@ -365,6 +366,9 @@
   },
   "포항공과대학교": {
    "1단계 합격자(11.20)": "https://adm-u.postech.ac.kr/entrance-exam/pass/"
+  },
+  "신한대학교": {
+   "수시 1·2차 합격자 발표(교과·실기·실적)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=E842F68391"
   }
  }
 }
