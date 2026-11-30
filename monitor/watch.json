@@ -86,7 +86,7 @@
   "중앙대학교": "https://admission.cau.ac.kr/",
   "가톨릭관동대학교": "https://ipsi.cku.ac.kr/",
   "국립한국해양대학교": "https://www.kmou.ac.kr/ipsi/",
-  "호서대학교": "https://intro2.uway.com/hoseo/",
+  "호서대학교": "https://ipsi.hoseo.ac.kr/",
   "선문대학교": "https://ilove.sunmoon.ac.kr/",
   "서울여자대학교": "https://admission.swu.ac.kr/bbs/board.php?bo_table=notice&sca=수시",
   "가톨릭대학교": "https://ipsi.catholic.ac.kr/",
@@ -182,7 +182,8 @@
    "학생부종합 1단계": "https://trs01.uwayapply.com/038NK6BKAAL0000000T41D"
   },
   "서원대학교": {
-   "합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=B8DA502D5A"
+   "합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=B8DA502D5A",
+   "비전학부(야) 합격자 발표(성인 대상)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=E649CA9622"
   },
   "서일대학교": {
    "합격자조회": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=46432F0BE77043B0882775254F872D7E"
@@ -311,10 +312,13 @@
    "실기고사 1단계 통과자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=2B92C5F8E162481991D289E642C3055C"
   },
   "동국대학교": {
-   "학생부종합 1단계": "http://ipsi.dongguk.edu/admission/html/rolling/noticeView.asp?BOARD_IDX=38576"
+   "학생부종합 1단계": "http://ipsi.dongguk.edu/admission/html/rolling/noticeView.asp?BOARD_IDX=38576",
+   "학생부위주[일괄]·실기/실적 합격자 발표(12.1 17시 예정)": "https://ipsi.dongguk.edu/admission/html/rolling/pass.asp"
   },
   "한국항공대학교": {
-   "항공운항학과 신체검사 대상자(공지)": "https://ibhak.kau.ac.kr/admission/html/guide/noticeView.asp?p_board_idx=6146"
+   "항공운항학과 신체검사 대상자(공지)": "https://ibhak.kau.ac.kr/admission/html/guide/noticeView.asp?p_board_idx=6146",
+   "논술우수자 항공운항학과 신체검사 대상자": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=0EFA6CD237",
+   "논술우수자 신체검사 대상자 발표(공지)": "https://ibhak.kau.ac.kr/admission/html/guide/noticeView.asp?p_board_idx=6153"
   },
   "서울신학대학교": {
    "수시 최종 합격자발표": "https://tis.stu.ac.kr/inc/ipsi/hakbu/login.jsp"
