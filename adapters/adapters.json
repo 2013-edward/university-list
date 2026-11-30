@@ -4747,7 +4747,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=4337B52B153C4D09B751518BF983217E",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=D32FE31B397E46EBB7DD8D7F5107E9E7",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -4757,7 +4757,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_recheck_before": "2026-11-24 08:36"
+     "_recheck_before": "2026-11-30 13:45"
     }
    },
    "verdict_rules": [
@@ -16752,10 +16752,10 @@
     },
     "const_params": {
      "_only": "잠재능력우수자면접,잠재능력우수자(면접),잠재능력우수자 면접,학교장추천,가톨릭지도자,장애인",
-     "_except": "신학,약학",
+     "_except": "신학",
      "_stage": "1",
      "_alt": "catholic2",
-     "_recheck_before": "2026-11-30 07:59"
+     "_recheck_before": "2026-11-30 13:45"
     }
    },
    "verdict_rules": [

@@ -266,7 +266,8 @@
   },
   "부산가톨릭대학교": {
    "수시모집 합격자 발표(전체 전형, 11.25 14시)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=4337B52B153C4D09B751518BF983217E",
-   "합격자 조회(목록)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=D8E7990E0B"
+   "합격자 조회(목록)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=D8E7990E0B",
+   "최초합격자 발표(새 주소)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=D32FE31B397E46EBB7DD8D7F5107E9E7"
   },
   "건국대학교(글로컬)": {
    "교과 등 최초합격자 발표": "https://was1.kku.ac.kr/ipsi/anun/pass/susi2/pass_su2_fnl_2027/index_login.jsp",
