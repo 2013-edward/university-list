@@ -1484,21 +1484,37 @@
     "제주대"
    ],
    "engine": "http",
-   "encoding": "euc-kr",
+   "encoding": "utf-8",
    "request": {
-    "url": "https://ipsi2.uwayapply.com/2027/fores/jejunu/pass/1/",
+    "url": "https://tis.jejunu.ac.kr/result_pass.do?method=main&p1=20&p2=1",
     "method": "POST",
-    "action_url": null,
+    "action_url": "https://tis.jejunu.ac.kr/result_pass.do?method=login",
     "fields": {
-     "name": "namekor",
-     "exam_no": "applyno",
-     "birth8": "birthdate2"
+     "name": "D_EXAMINEE_NM",
+     "exam_no": "D_EXAMINEE_NO",
+     "birth6": "D_RRNUM"
     },
     "const_params": {
-     "_only": "(발표 전)"
+     "D_SEARCH_TITLE": "2027학년도 수시 학생부종합 1단계 합격자 발표",
+     "_only": "종합,학종",
+     "_stage": "1"
     }
    },
    "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:정보|자료|응시자|지원자)가?\\s*없|조회된\\s*(?:정보|내역|자료)이?가?\\s*없|정확하게\\s*입력|확인하여\\s*주",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
+     "result": "not_open",
+     "capture": false
+    },
     {
      "match": "regex",
      "text": null,
@@ -1507,66 +1523,17 @@
      "capture": true
     },
     {
-     "match": "contains",
-     "text": "불합격",
-     "pattern": null,
+     "match": "regex",
+     "text": null,
+     "pattern": "불합격|합격자\\s*명단에\\s*없|아쉽게도",
      "result": "fail",
      "capture": false
     },
     {
-     "match": "contains",
-     "text": "합격을 축하",
-     "pattern": null,
+     "match": "regex",
+     "text": null,
+     "pattern": "(?:1\\s*단계\\s*)?합격(?!자|\\s*여부|\\s*발표)|합격을\\s*(?:진심으로\\s*)?축하|합격하(?:였|셨)",
      "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "최초합격",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표 기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "일치하는 정보가 없습니다",
-     "pattern": null,
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "조회된 내역이 없습니다",
-     "pattern": null,
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "정확하게 입력",
-     "pattern": null,
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격자 명단에 없습니다",
-     "pattern": null,
-     "result": "no_match",
      "capture": false
     }
    ]
