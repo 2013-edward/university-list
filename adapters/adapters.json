@@ -17001,8 +17001,8 @@
      "iphakYear": "2027",
      "mojipGb": "351",
      "langGb": "1",
-     "_only": "성균인재,과학인재,특기자,실기",
-     "_stage": "final"
+     "_stage": "final",
+     "_recheck_before": "2026-12-01 09:00"
     }
    },
    "verdict_rules": [
