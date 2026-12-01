@@ -38,9 +38,7 @@
   "백석대학교": "합격자 조회에 지원자 휴대폰 번호가 필요해 자동 조회하지 않음 — https://trs02.uwayapply.com/052JJOBV2577L5000001ON/login 에서 직접 확인",
   "배재대학교": "수험생서비스 로그인 후 메뉴에서 확인(자동 조회 미지원)",
   "경일대학교": "합격자 조회에 비밀번호 필요",
-  "한국교원대학교": "수험생서비스 로그인 후 메뉴에서 확인(자동 조회 미지원)",
-  "부산교육대학교": "합격자 조회에 비밀번호 필요",
-  "경인교육대학교": "합격자 조회에 비밀번호 필요"
+  "한국교원대학교": "수험생서비스 로그인 후 메뉴에서 확인(자동 조회 미지원)"
  },
  "adapters": {
   "afa": {
@@ -18544,6 +18542,150 @@
      "text": null,
      "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*)?합격(?!자)|최초\\s*합격(?!자)",
      "result": "pass",
+     "capture": false
+    }
+   ]
+  },
+  "bnue": {
+   "univ_id": "bnue",
+   "name": "부산교육대학교",
+   "aliases": [
+    "부산교대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://bnue.koedu.ac.kr/PASS_INFO",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "exam_no": "apctNo",
+     "name": "stdNm",
+     "birth8": "bthDt"
+    },
+    "const_params": {
+     "_browser": "1",
+     "_b_js": "(function(){function go(){try{if(document.getElementById('apctNo'))return;var k='_hgk_clicked';if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a,button,li');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(t.length<25&&/합격자조회|합격자발표|합격조회|합격여부/.test(t)){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_fill": "#apctNo=exam_no,#stdNm=name,#bthDt=birth8,#apctPwd=birth8",
+     "_b_click": "button:has-text('LOGIN')",
+     "_b_done": "불합격|합격|예비|일치|없습니다|기간이",
+     "_b_wait_ms": "25000",
+     "_stage": "1"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:정보|자료|지원자)가?\\s*없|정보가\\s*일치하지|조회된\\s*(?:정보|자료)가\\s*없",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?불합격",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:합격)?\\s*(?:번호|순위|후보)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?합격|1단계\\s*합격(?!자)|면접\\s*대상(?!자\\s*(?:발표|조회|및|고사장))|합격을\\s*(?:진심으로\\s*)?축하|합격하셨|합격하였",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "불합격",
+     "result": "fail",
+     "capture": false
+    }
+   ]
+  },
+  "ginue": {
+   "univ_id": "ginue",
+   "name": "경인교육대학교",
+   "aliases": [
+    "경인교대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://ginue.koedu.ac.kr/PASS_INFO",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "exam_no": "apctNo",
+     "name": "stdNm",
+     "birth8": "bthDt"
+    },
+    "const_params": {
+     "_browser": "1",
+     "_b_js": "(function(){function go(){try{if(document.getElementById('apctNo'))return;var k='_hgk_clicked';if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a,button,li');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(t.length<25&&/합격자조회|합격자발표|합격조회|합격여부/.test(t)){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_fill": "#apctNo=exam_no,#stdNm=name,#bthDt=birth8,#apctPwd=birth8",
+     "_b_click": "button:has-text('LOGIN')",
+     "_b_done": "불합격|합격|예비|일치|없습니다|기간이",
+     "_b_wait_ms": "25000",
+     "_stage": "1"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:정보|자료|지원자)가?\\s*없|정보가\\s*일치하지|조회된\\s*(?:정보|자료)가\\s*없",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?불합격",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:합격)?\\s*(?:번호|순위|후보)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?합격|1단계\\s*합격(?!자)|면접\\s*대상(?!자\\s*(?:발표|조회|및|고사장))|합격을\\s*(?:진심으로\\s*)?축하|합격하셨|합격하였",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "불합격",
+     "result": "fail",
      "capture": false
     }
    ]
