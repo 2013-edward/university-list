@@ -16997,12 +16997,15 @@
      "birth6": "birthday"
     },
     "const_params": {
-     "method": "selectUsrInfo",
-     "iphakYear": "2027",
-     "mojipGb": "351",
-     "langGb": "1",
+     "_browser": "1",
+     "_b_fill": "[name=suhumNo]=exam_no,[name=korName]=name,[name=birthday]=birth6",
+     "_b_click": "text=조회하기",
+     "_b_done": "불합격|합격(?!자\\s*조회|자\\s*발표|자조회)|명단에|일치|없습니다|기간이",
+     "_b_wait_ms": "20000",
+     "_b_track_re": "(?m)^\\s*(?:지원\\s*)?전형\\s*(?:유형|명|구분)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
+     "_b_dept_re": "(?m)^\\s*(?:모집단위|지원학과|학과|학부\\(과\\))(?:명)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
      "_stage": "final",
-     "_recheck_before": "2026-12-01 09:00"
+     "_recheck_before": "2026-12-01 09:25"
     }
    },
    "verdict_rules": [
