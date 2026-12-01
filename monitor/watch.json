@@ -329,7 +329,7 @@
   },
   "동국대학교": {
    "학생부종합 1단계": "http://ipsi.dongguk.edu/admission/html/rolling/noticeView.asp?BOARD_IDX=38576",
-   "학생부위주[일괄]·실기/실적 합격자 발표(12.1 17시 예정)": "https://ipsi.dongguk.edu/admission/html/rolling/pass.asp"
+   "학생부위주(일괄)·실기/실적 최초합격자 (12.1)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C2B00CD490B747BF9AD177A335D41E8E"
   },
   "한국항공대학교": {
    "항공운항학과 신체검사 대상자(공지)": "https://ibhak.kau.ac.kr/admission/html/guide/noticeView.asp?p_board_idx=6146",
@@ -393,6 +393,47 @@
   },
   "성균관대학교": {
    "학생부종합(성균인재/과학인재)·실기/실적 최초합격자 발표": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59552"
-  }
+  },
+  "원광대학교": {
+   "최종 합격자(종합 면접미실시·교과·실기·특기)": "https://trs02.uwayapply.com/052PJOBV257567O000RL5O/login",
+   "학생부종합 1단계(의·치·한·약·원불교)": "https://trs02.uwayapply.com/052NJOBV2575680000T41D/login",
+   "최종 합격자(2년제학과)": "https://trs02.uwayapply.com/052SJOBV257567FVVUOOO3/login"
+  },
+  "부산대학교": {
+   "학생부종합 1단계(면접대상자) 공고 (11.30)": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=50551&m=read",
+   "실기/실적·체육특기자 합격자": "https://go.pusan.ac.kr/college_2016/pages/index.asp?p=50&b=B_1_1&bn=50536&m=read"
+  },
+  "울산대학교": {
+   "수시모집 합격자 조회": "https://uwin.ulsan.ac.kr/guwin/enff/eentn/w/BAW001.aspx"
+  },
+  "한경국립대학교": {
+   "수시모집 최초 합격자": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=CC5C48DDF1",
+   "특성화고졸재직자 예비합격자(성인 대상)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=04C161D73C"
+  },
+  "대진대학교": {
+   "수시 최초합격자": "https://trs02.uwayapply.com/0383K6BK90RG000000OOO3/login"
+  },
+  "동아대학교": {
+   "잠재능력우수자 1단계": "https://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31367",
+   "의예과 1단계": "https://ent.donga.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=31368",
+   "실기/실적 최초합격자": "https://ent.donga.ac.kr/admission/html/counsel/noticeView.asp?BOARD_IDX=31322"
+  },
+  "한남대학교": {
+   "수시 최초합격자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A9480EE009024CAA85030BAD34966AFF",
+   "학생부종합 1단계": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=054F1C1B927C48D9867573A1358706C4"
+  },
+  "평택대학교": {
+   "수시 최초합격자": "https://trs01.uwayapply.com/038AK6BK8RP3VVVVVV5UH0/login"
+  },
+  "동국대학교(경주)": {
+   "학생부종합 1단계": "https://ipsi.dongguk.ac.kr/article/notice/detail/112351"
+  },
+  "한밭대학교": {
+   "실기위주 최초합격": "https://www.hanbat.ac.kr/admission/"
+  },
+  "공주대학교": {
+   "학생부종합 면접대상자 발표": "https://ipsi.kongju.ac.kr/kor/article/ATCLc741e0a3f/16975"
+  },
+  "을지대학교": {}
  }
 }

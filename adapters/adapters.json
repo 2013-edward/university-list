@@ -4287,17 +4287,28 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://ipsi.dongguk.edu/admission/html/rolling/notice.asp",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C2B00CD490B747BF9AD177A335D41E8E",
     "method": "POST",
     "action_url": null,
     "fields": {
-     "name": "USER_NM",
-     "exam_no": "USER_ID",
-     "birth6": "USER_BIRT"
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
     },
-    "const_params": {}
+    "const_params": {
+     "_only": "학교장추천,실기,특기,서류형",
+     "_stage": "final",
+     "_recheck_before": "2026-12-02 08:20"
+    }
    },
    "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
     {
      "match": "regex",
      "text": null,
@@ -4321,28 +4332,21 @@
     },
     {
      "match": "contains",
-     "text": "축하합니다",
+     "text": "합격하셨습니다",
      "pattern": null,
      "result": "pass",
      "capture": false
     },
     {
      "match": "contains",
-     "text": "최초합격",
+     "text": "합격하였습니다",
      "pattern": null,
      "result": "pass",
      "capture": false
     },
     {
      "match": "contains",
-     "text": "추가합격",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "&quot;합격&quot;",
+     "text": "합격입니다",
      "pattern": null,
      "result": "pass",
      "capture": false
@@ -4356,9 +4360,9 @@
     },
     {
      "match": "contains",
-     "text": "입력하신 정보가 존재하지 않습니다",
+     "text": "발표기간이 아닙니다",
      "pattern": null,
-     "result": "no_match",
+     "result": "not_open",
      "capture": false
     }
    ]
@@ -17973,7 +17977,8 @@
     },
     "const_params": {
      "_only": "외식조리,미용피부,호텔관광,웰니스케어,부사관",
-     "_stage": "final"
+     "_stage": "final",
+     "_alt": "wku2,wku3"
     }
    },
    "verdict_rules": [
@@ -17982,6 +17987,228 @@
      "text": "조회된 데이터가 없습니다",
      "pattern": null,
      "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "wku2": {
+   "univ_id": "wku2",
+   "name": "원광대학교",
+   "aliases": [
+    "원광대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs02.uwayapply.com/052PJOBV257567O000RL5O/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_except": "외식조리,미용피부,호텔관광,웰니스케어,부사관,의예,치의예,한의예,약학,한약,간호,원불교,체육교육,군사",
+     "_stage": "final",
+     "_alt_of": "wku",
+     "_recheck_before": "2026-12-02 08:40"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "wku3": {
+   "univ_id": "wku3",
+   "name": "원광대학교",
+   "aliases": [
+    "원광대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs02.uwayapply.com/052NJOBV2575680000T41D/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_only": "의예,치의예,한의예,약학,한약,원불교,지역의사",
+     "_stage": "1",
+     "_alt_of": "wku",
+     "_recheck_before": "2026-12-02 08:40"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "fail",
      "capture": false
     },
     {
