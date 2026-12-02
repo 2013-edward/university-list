@@ -312,7 +312,8 @@
   "중앙대학교": {
    "실기/실적(특기형) 최초합격": "https://campus.cau.ac.kr/uih/UihCon40_New.jsp?e_gubun=81DAB3BF3149074EAFCAA4A925B5386E",
    "실기/실적(실기형) 최초합격": "https://campus.cau.ac.kr/uih/UihCon40_New.jsp?e_gubun=33FF4BE89E836B38DD10B96AD3304B58",
-   "학생부종합 1단계(공지)": "https://admission.cau.ac.kr/main.do"
+   "학생부종합 1단계(공지)": "https://admission.cau.ac.kr/main.do",
+   "학생부종합 1단계 조회(보안문자)": "https://campus.cau.ac.kr/uih/UihCon40_New.jsp?e_gubun=84AD07F48EE17AE516D74F4817420719"
   },
   "국립한국해양대학교": {
    "지역인재 1단계": "https://trs03.uwayapply.com/052HJOBV2572QF80001GKC/login"
@@ -366,7 +367,8 @@
    "수시모집 합격자 발표": "https://trs02.uwayapply.com/052YJOBV257BRH7VVUKC54/login"
   },
   "한림성심대학교": {
-   "수시1차 합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=7318B2B3D0"
+   "수시1차 합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=7318B2B3D0",
+   "수시1차 합격조회(팝업)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C241030133B448F38A608EB98F4AA3A1"
   },
   "가톨릭대학교": {
    "학생부종합 1단계(신학과 제외)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9DB563D7E51C4C3895C30B3882FACC1E",
