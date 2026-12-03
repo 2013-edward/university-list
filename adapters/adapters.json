@@ -3283,7 +3283,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs02.uwayapply.com/0523JOBV257C810000OOO3/login",
+    "url": "https://trs02.uwayapply.com/0384K6BKA40FVVVVVUONEE/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -3292,14 +3292,20 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_only": "상명인재전형스포츠건강관리,상명인재전형조형예술,상명인재전형)스포츠건강관리,상명인재전형)조형예술,상명인재스포츠건강관리,상명인재조형예술",
-     "_stage": "1",
-     "_recheck_before": "2026-11-25 08:25",
+     "_stage": "final",
      "_except": "천안",
-     "_alt": "smu_cheonan2"
+     "_alt": "smu_cheonan2",
+     "_recheck_before": "2026-12-04 08:18"
     }
    },
    "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
     {
      "match": "regex",
      "text": null,
@@ -3322,13 +3328,6 @@
      "capture": false
     },
     {
-     "match": "contains",
-     "text": "조회된 데이터가 없습니다",
-     "pattern": null,
-     "result": "fail",
-     "capture": false
-    },
-    {
      "match": "regex",
      "text": null,
      "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
@@ -3340,13 +3339,6 @@
      "text": "불합격",
      "pattern": null,
      "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "(입실\\s*(시간|장소)|고사장\\s*(안내|정보|:))",
-     "result": "pass",
      "capture": false
     },
     {
