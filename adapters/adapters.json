@@ -37,8 +37,7 @@
   "서울교육대학교": "합격자 조회가 입학정보시스템 로그인(비밀번호를 문자로 받아 설정) 방식이라 자동 조회하지 않음 — https://snue.koedu.ac.kr/PASS_INFO/index 에서 직접 확인",
   "백석대학교": "합격자 조회에 지원자 휴대폰 번호가 필요해 자동 조회하지 않음 — https://trs02.uwayapply.com/052JJOBV2577L5000001ON/login 에서 직접 확인",
   "배재대학교": "수험생서비스 로그인 후 메뉴에서 확인(자동 조회 미지원)",
-  "경일대학교": "합격자 조회에 비밀번호 필요",
-  "한국교원대학교": "수험생서비스 로그인 후 메뉴에서 확인(자동 조회 미지원)"
+  "경일대학교": "합격자 조회에 비밀번호 필요"
  },
  "adapters": {
   "afa": {
@@ -19778,6 +19777,67 @@
      "text": "발표기간이 아닙니다",
      "pattern": null,
      "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "knue": {
+   "univ_id": "knue",
+   "name": "한국교원대학교",
+   "aliases": [
+    "교원대",
+    "한국교원대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://web.knue.ac.kr/NRLogin201.do",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "exam_no": "S_SUHEOM_NO",
+     "name": "S_NAME",
+     "birth8": "S_BIRTH"
+    },
+    "const_params": {
+     "_browser": "1",
+     "_b_js": "(function(){function go(){try{var k='_hgk_knue';if(document.getElementById('S_SUHEOM_NO')){sessionStorage.removeItem(k);return;}if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(/1단계합격조회|합격조회|합격자조회/.test(t)&&t.length<20){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_fill": "#S_SUHEOM_NO=exam_no,#S_NAME=name,#S_BIRTH=birth8",
+     "_b_click": "input[value='로그인']",
+     "_b_done": "결과\\s*확인\\s*(?:불합격|(?:제?\\s*1\\s*단계\\s*)?합격)|발표기간 또는 대상자가 아닙니다|일치하지 않습니다",
+     "_b_wait_ms": "30000",
+     "_b_track_re": "(?m)^\\s*전형명\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
+     "_b_dept_re": "(?m)^\\s*모집단위\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
+     "_stage": "1"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "발표기간\\s*또는\\s*대상자가\\s*아닙니다",
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하지\\s*않습니다",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "결과\\s*확인\\s*불합격",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "결과\\s*확인\\s*(?:제?\\s*1\\s*단계\\s*)?합격",
+     "result": "pass",
      "capture": false
     }
    ]
