@@ -177,7 +177,8 @@
   "한국예술종합학교": "https://www.karts.ac.kr/main/appl.do",
   "청강문화산업대학": "https://ipsi.ck.ac.kr/bbs/board.php?bo_table=notice",
   "한국영상대학교": "https://ipsi.pro.ac.kr/ipsi/main.do",
-  "대림대학교": "https://ent.daelim.ac.kr/"
+  "대림대학교": "https://ent.daelim.ac.kr/",
+  "부산외국어대학교": "https://enter.bufs.ac.kr/"
  },
  "seen": {
   "건국대학교": {
@@ -548,6 +549,9 @@
   },
   "오산대학교": {
    "수시2차 합격자 발표 및 등록 안내(12.11 발표)": "https://iphak.osan.ac.kr/index.html?menuno=469&bbsno=556307&boardno=654"
+  },
+  "부산외국어대학교": {
+   "수시 합격자 확인하기": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=767F6E591741426D8E2EF1C7A0693886"
   }
  }
 }
