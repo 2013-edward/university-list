@@ -246,7 +246,9 @@
    "수시모집 합격자 발표 안내": "https://ipsi.dyu.ac.kr/information/information_01/?mod=document&uid=4146"
   },
   "명지대학교": {
-   "학생부종합 1단계 합격자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C1587343BDC14159917AAC50BA2EEEB9"
+   "학생부종합 1단계 합격자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C1587343BDC14159917AAC50BA2EEEB9",
+   "수시 최초합격자 발표(교과·종합·실기, 12.8~)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E3C77DBE2EAF409498EF777544FC4BA1",
+   "수시모집 합격자 안내사항(12.5)": "https://iphak.mju.ac.kr/pages/?p=9&b=B_1_1&bn=30969&m=read"
   },
   "백석대학교": {
    "수시모집 합격자 조회(휴대폰 번호 필요)": "https://trs02.uwayapply.com/052JJOBV2577L5000001ON/login"
@@ -458,7 +460,9 @@
   "한림성심대학교": {
    "수시1차 합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=7318B2B3D0",
    "수시1차 합격조회(팝업)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C241030133B448F38A608EB98F4AA3A1",
-   "합격자 조회(mncapro, 수시2차 12.8 예정)": "https://r4-pass02.mncapro.com/hsc/pass/pass.php?CODE=Ty9TSmxia2lzemJGdjZNZkMxT0NkVFExN1F1a2FlL2g1THlaNnBOQ0E4cz0%3D"
+   "합격자 조회(mncapro, 수시2차 12.8 예정)": "https://r4-pass02.mncapro.com/hsc/pass/pass.php?CODE=Ty9TSmxia2lzemJGdjZNZkMxT0NkVFExN1F1a2FlL2g1THlaNnBOQ0E4cz0%3D",
+   "합격자 조회(목록, 수시2차 추정)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=3A72423021",
+   "합격자 조회(고지서 확인, mncapro)": "https://r4-pass02.mncapro.com/hsc/pass/pass.php?CODE=QXRoOEljUUk4VUo5Y1FqbWpwcjdJdXYwSi9WOWpiV0R4VCtiN2o0MVdrYz0%3D"
   },
   "가톨릭대학교": {
    "학생부종합 1단계(신학과 제외)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9DB563D7E51C4C3895C30B3882FACC1E",
@@ -543,7 +547,9 @@
    "학생부종합 1단계 결과 이의신청 안내(12.3, 1단계 발표됨)": "https://admission.hallym.ac.kr/bbs/admission/957/393469/artclView.do"
   },
   "여주대학교": {
-   "수시1차 합격자 조회": "https://go.yit.ac.kr/entr/aply/login?entexamfg=E010010001&collshfg=E010030010&mc=E010920002"
+   "수시1차 합격자 조회": "https://go.yit.ac.kr/entr/aply/login?entexamfg=E010010001&collshfg=E010030010&mc=E010920002",
+   "수시2차 합격자 조회(12.8 15시~)": "https://go.yit.ac.kr/entr/aply/login?entexamfg=E010010001&collshfg=E010030011&mc=E010920002",
+   "수시(1,2차) 합격 및 등록 안내": "https://ipsi.yit.ac.kr/ipsi/cms/CM_BB01_CON/CM_BB01_V01.do?MENU_SN=3192&BBS_SN=34698"
   },
   "인덕대학교": {
    "수시 1차 합격자": "https://pass.induk.ac.kr/into/announce?uid=21"
@@ -595,7 +601,8 @@
    "최초 합격자 발표": "https://trs01.uwayapply.com/052JJOBV24RU6O000001ON/login"
   },
   "청운대학교": {
-   "2027학년도 수시 조회": "https://trs02.uwayapply.com/0471K3GQUF0QD80000Q7JO"
+   "2027학년도 수시 조회": "https://trs02.uwayapply.com/0471K3GQUF0QD80000Q7JO",
+   "합격자 조회(유웨이 2)": "https://trs02.uwayapply.com/0383K6BK4D6G000000OOO3"
   },
   "용인예술과학대학교": {
    "합격자 조회(mncapro) 1": "https://r4-pass02.mncapro.com/ysc/pass/pass.php?CODE=WVU1SFdVRTJWK1JHbjcxUUVzMDJOQkVaRkJ5d1BGSzIyYUN3cnhVS2tVQT0=",
@@ -615,6 +622,10 @@
   },
   "한국과학기술원": {
    "Regular Admission 1단계 합격자 조회 공지": "https://admission.kaist.ac.kr/undergraduate/ (공지 2285)"
+  },
+  "유한대학교": {
+   "수시2차 합격자 발표 및 등록 안내(12.17 발표)": "https://sky.yuhan.ac.kr/bbs/data/view.do?bbs_mst_idx=BM0000004016&menu_idx=4106&data_idx=BD0000000633",
+   "합격자 조회 목록": "https://pims.jinhakapply.com/Pass/4122/PassServiceList.aspx"
   }
  }
 }
