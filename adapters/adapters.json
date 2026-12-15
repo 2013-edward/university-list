@@ -5552,7 +5552,9 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_except": "논술"
+     "_except": "논술",
+     "_alt": "syu2",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -7114,7 +7116,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://r4-pass.mncapro.com/du/pass/pass.php?CODE=MDRiTnZ0dEJvQ0Z4T1l3Y2xFMEpmUkg3MTM1cU1pcmlxMlE4TDhrN0hvWT0=",
+    "url": "https://r4-pass.mncapro.com/du/pass/pass.php?CODE=THBUejFicDBjK2V3cm1wTjhxNmhvVWFtcHZYcWlqTTRqREhXc2crNzQ2bz0=",
     "method": "POST",
     "action_url": "https://r4-pass.mncapro.com/du/pass/result.php",
     "fields": {
@@ -7124,14 +7126,13 @@
     },
     "const_params": {
      "ipsiyear": "2027",
-     "apply_cd": "CET12002",
+     "apply_cd": "CET12001",
      "apply_gr": "1",
-     "service_cd": "susiPass1",
+     "service_cd": "susiDoc",
      "chasu": "0",
-     "service_gb": "1",
      "_pre_posts": "student_list.php,resultConfig.php",
      "_stage": "final",
-     "_recheck_before": "2026-11-09 14:15"
+     "_recheck_before": "2026-12-16 08:14"
     }
    },
    "verdict_rules": [
@@ -7327,7 +7328,9 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_stage": "final"
+     "_stage": "final",
+     "_alt": "kbu2",
+     "_recheck_before": "2026-12-16 08:14"
     }
    },
    "verdict_rules": [
@@ -8409,7 +8412,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://r4-pass02.mncapro.com/gtec/pass/pass.php?CODE=aFdlVVZWcU9xdFMra1Z0Y0VLNFpFckVZdHpPWHpaY0pqNHNJRmg3Tkh2Zz0=",
+    "url": "https://r4-pass02.mncapro.com/gtec/pass/pass.php?CODE=YWZPRFZWNFcvOXZMNmJiMEgyeG9MNFdhV2tzNXZZYU9uRyt5WFpRd0YxTT0=",
     "method": "POST",
     "action_url": "https://r4-pass02.mncapro.com/gtec/pass/result.php",
     "fields": {
@@ -8419,14 +8422,15 @@
     },
     "const_params": {
      "ipsiyear": "2027",
-     "apply_cd": "ET011",
+     "apply_cd": "ET012",
      "apply_gr": "1",
-     "service_cd": "susiHap1",
-     "service_gb": "1",
+     "service_cd": "susiDoc",
+     "service_gb": "2",
      "chasu": "0",
      "PRE_REC_CD": "N",
      "_pre_posts": "student_list.php,resultConfig.php",
-     "_stage": "final"
+     "_stage": "final",
+     "_recheck_before": "2026-12-16 08:14"
     }
    },
    "verdict_rules": [
@@ -11060,7 +11064,7 @@
      "_b_wait_ms": "20000",
      "_stage": "final",
      "_b_js": "(function(){var d=false;setInterval(function(){if(d)return;var b=document.querySelectorAll('.btnAnnouncementStudent');if(b.length<2)return;var f=document.querySelector('#SearchStudentform #StudentNumber');var v=f?f.value.trim():'';for(var i=0;i<b.length;i++){if((b[i].getAttribute('StudentNumber')||'').trim()==v){d=true;b[i].click();return;}}},500);})();",
-     "_recheck_before": "2026-11-10 13:30",
+     "_recheck_before": "2026-12-16 08:14",
      "_b_track_re": "모집전형\\s+([^\\n]+?)\\s*(?:\\n|지원학과|$)",
      "_b_dept_re": "지원학과\\s+([^\\n]+?)\\s*(?:\\n|합격여부|$)"
     }
@@ -20230,6 +20234,193 @@
     {
      "match": "contains",
      "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "syu2": {
+   "univ_id": "syu2",
+   "name": "삼육대학교",
+   "aliases": [
+    "삼육대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=738FA21AA85E4623BED7C2A662E03208",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "논술",
+     "_stage": "final",
+     "_alt_of": "syu",
+     "_recheck_before": "2026-12-16 08:14"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "kbu2": {
+   "univ_id": "kbu2",
+   "name": "경복대학교",
+   "aliases": [
+    "경복대",
+    "경복대학"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=FB18443187",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_alt_of": "kbu",
+     "_recheck_before": "2026-12-16 08:14"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "해당기간이 아닙니다",
      "pattern": null,
      "result": "not_open",
      "capture": false
