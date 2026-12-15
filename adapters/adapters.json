@@ -5552,7 +5552,7 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_except": "논술",
+     "_except": "논술,학교장추천",
      "_alt": "syu2",
      "_stage": "final"
     }
@@ -20258,10 +20258,10 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_only": "논술",
+     "_only": "논술,학교장추천",
      "_stage": "final",
      "_alt_of": "syu",
-     "_recheck_before": "2026-12-16 08:14"
+     "_recheck_before": "2026-12-16 08:55"
     }
    },
    "verdict_rules": [
