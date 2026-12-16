@@ -2709,9 +2709,7 @@
      "_b_click": "button:has-text('로그인')",
      "_b_wait_ms": "20000",
      "_stage": "final",
-     "_b_done": "합격여부|지원자\\s*명단에\\s*없|발표기간이\\s*아닙니다",
-     "_recheck_before": "2026-12-17 07:20",
-     "_recheck_fail": "1"
+     "_b_done": "합격여부|지원자\\s*명단에\\s*없|발표기간이\\s*아닙니다"
     }
    },
    "verdict_rules": [
