@@ -5324,22 +5324,20 @@
     "action_url": null,
     "fields": {
      "exam_no": "examNo",
-     "name": "korNm",
+     "name": "pkorNm",
      "birth6": "birth"
     },
     "const_params": {
-     "task": "f_EntrUserLoginList",
-     "campFg": "",
-     "entrYy": "",
-     "collDiv": "",
-     "loginType": "2",
-     "encFg": "Y",
-     "_sha256": "birth",
      "_stage": "final",
-     "_next_url": "passAnun.jsp?seltType={}",
      "_except": "의예,Cogito,자기추천,종합,학종",
      "_alt": "kku2,kku3",
-     "_recheck_before": "2026-11-24 15:30"
+     "_browser": "1",
+     "_b_js": "(function(){function go(){try{if(sessionStorage.getItem('_hgk_kku'))return;var e=document.querySelector('[onclick*=doPass],a[href*=doPass]');if(e&&!document.querySelector('input[name=examNo]')){sessionStorage.setItem('_hgk_kku','1');e.click();}}catch(x){}}if(document.querySelector&&document.readyState!='loading')go();document.addEventListener('DOMContentLoaded',function(){if(document.querySelector('input[name=examNo]'))sessionStorage.removeItem('_hgk_kku');go();setTimeout(go,800);});})();",
+     "_b_fill": "[name=examNo]=exam_no,[name=pkorNm]=name,[name=birth]=birth6",
+     "_b_click": "a.btnlogin",
+     "_b_done": "불합격|합격(?!자\\s*(?:발표|조회)|자조회)|예비|일치|없습니다|확인하시|기간이",
+     "_b_wait_ms": "25000",
+     "_recheck_before": "2026-12-16 12:55"
     }
    },
    "verdict_rules": [
@@ -15853,22 +15851,20 @@
     "action_url": null,
     "fields": {
      "exam_no": "examNo",
-     "name": "korNm",
+     "name": "pkorNm",
      "birth6": "birth"
     },
     "const_params": {
-     "task": "f_EntrUserLogin",
-     "campFg": "",
-     "entrYy": "",
-     "collDiv": "",
-     "loginType": "2",
-     "encFg": "Y",
-     "_sha256": "birth",
      "_stage": "1",
-     "_next_url": "passAnun.jsp?seltType={}",
-     "_recheck_before": "2026-11-24 15:30",
      "_only": "Cogito,자기추천,종합,학종",
-     "_alt_of": "kku"
+     "_alt_of": "kku",
+     "_browser": "1",
+     "_b_js": "(function(){function go(){try{if(sessionStorage.getItem('_hgk_kku'))return;var e=document.querySelector('[onclick*=doPass],a[href*=doPass]');if(e&&!document.querySelector('input[name=examNo]')){sessionStorage.setItem('_hgk_kku','1');e.click();}}catch(x){}}if(document.querySelector&&document.readyState!='loading')go();document.addEventListener('DOMContentLoaded',function(){if(document.querySelector('input[name=examNo]'))sessionStorage.removeItem('_hgk_kku');go();setTimeout(go,800);});})();",
+     "_b_fill": "[name=examNo]=exam_no,[name=pkorNm]=name,[name=birth]=birth6",
+     "_b_click": "a.btnlogin",
+     "_b_done": "불합격|합격(?!자\\s*(?:발표|조회)|자조회)|예비|일치|없습니다|확인하시|기간이",
+     "_b_wait_ms": "25000",
+     "_recheck_before": "2026-12-16 12:55"
     }
    },
    "verdict_rules": [
@@ -15984,23 +15980,21 @@
     "action_url": null,
     "fields": {
      "exam_no": "examNo",
-     "name": "korNm",
+     "name": "pkorNm",
      "birth6": "birth"
     },
     "const_params": {
-     "task": "f_EntrUserLogin",
-     "campFg": "",
-     "entrYy": "",
-     "collDiv": "",
-     "loginType": "2",
-     "encFg": "Y",
-     "_sha256": "birth",
      "_stage": "1",
-     "_next_url": "passAnun.jsp?seltType={}",
-     "_recheck_before": "2026-11-24 15:30",
+     "_except": "Cogito,자기추천,종합,학종",
      "_only": "의예",
      "_alt_of": "kku",
-     "_except": "Cogito,자기추천,종합,학종"
+     "_browser": "1",
+     "_b_js": "(function(){function go(){try{if(sessionStorage.getItem('_hgk_kku'))return;var e=document.querySelector('[onclick*=doPass],a[href*=doPass]');if(e&&!document.querySelector('input[name=examNo]')){sessionStorage.setItem('_hgk_kku','1');e.click();}}catch(x){}}if(document.querySelector&&document.readyState!='loading')go();document.addEventListener('DOMContentLoaded',function(){if(document.querySelector('input[name=examNo]'))sessionStorage.removeItem('_hgk_kku');go();setTimeout(go,800);});})();",
+     "_b_fill": "[name=examNo]=exam_no,[name=pkorNm]=name,[name=birth]=birth6",
+     "_b_click": "a.btnlogin",
+     "_b_done": "불합격|합격(?!자\\s*(?:발표|조회)|자조회)|예비|일치|없습니다|확인하시|기간이",
+     "_b_wait_ms": "25000",
+     "_recheck_before": "2026-12-16 12:55"
     }
    },
    "verdict_rules": [
