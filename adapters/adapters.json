@@ -17838,7 +17838,12 @@
      "result": "not_open",
      "capture": false
     }
-   ]
+   ],
+   "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=95E3F90FF434408994DF53F4763BC2F7",
+   "const_params": {
+    "_only": "종합,논술",
+    "_stage": "final"
+   }
   },
   "skku": {
    "univ_id": "skku",
