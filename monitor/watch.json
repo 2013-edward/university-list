@@ -179,7 +179,8 @@
   "한국영상대학교": "https://ipsi.pro.ac.kr/ipsi/main.do",
   "대림대학교": "https://ent.daelim.ac.kr/",
   "부산외국어대학교": "https://enter.bufs.ac.kr/",
-  "육군사관학교": "https://www.kma.ac.kr"
+  "육군사관학교": "https://www.kma.ac.kr",
+  "중원대학교": "https://ipsi.jwu.ac.kr/"
  },
  "seen": {
   "건국대학교": {
@@ -733,6 +734,9 @@
   },
   "인하공업전문대학": {
    "수시 1·2차 합격자 문서등록 안내(12.15)": "https://ipsi.inhatc.ac.kr/bbs/ipsi/9/111872/artclView.do"
+  },
+  "중원대학교": {
+   "수시모집 합격자 조회": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=26FB6348153B45A89A400741A0F1B5A9"
   }
  }
 }
