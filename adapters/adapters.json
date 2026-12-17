@@ -17331,7 +17331,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=351&langGb=1&acsTkGb=",
+    "url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=350&langGb=1&acsTkGb=",
     "method": "POST",
     "action_url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do",
     "fields": {
@@ -17343,94 +17343,22 @@
      "_browser": "1",
      "_b_fill": "[name=suhumNo]=exam_no,[name=korName]=name,[name=birthday]=birth6",
      "_b_click": "text=조회하기",
-     "_b_done": "HGK_END|명단에|불합격|합격(?!자\\s*조회|자\\s*발표|자조회)|전형유형",
-     "_b_wait_ms": "45000",
+     "_b_done": "명단에|찾을\\s*수\\s*없|불합격|합격(?!자\\s*조회|자\\s*발표|자조회)|전형유형|일치|기간이",
+     "_b_wait_ms": "25000",
      "_b_track_re": "(?m)^\\s*(?:지원\\s*)?전형\\s*(?:유형|명|구분)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
      "_b_dept_re": "(?m)^\\s*(?:모집단위|지원학과|학과|학부\\(과\\))(?:명)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
      "_stage": "final",
-     "_recheck_before": "2026-12-15 10:10",
-     "_alt": "skku2",
-     "_b_js": "(function(){var S=sessionStorage,K='_hgk_sk';\nfunction f(n){return document.querySelector('[name='+n+']');}\nfunction mg(){var m=f('mojipGb');return m?m.value:'';}\nfunction save(){var a=f('suhumNo'),b=f('korName'),c=f('birthday');if(a&&b&&c&&a.value&&mg()=='351'){S.setItem(K,JSON.stringify([a.value,b.value,c.value]));S.removeItem(K+'t');S.removeItem(K+'s');}}\ndocument.addEventListener('click',save,true);document.addEventListener('input',save,true);\nfunction tick(){try{var t=document.body?document.body.innerText:'';var v=S.getItem(K);\nif(/찾을 수 없습니다/.test(t)&&v){if(!S.getItem(K+'t')){S.setItem(K+'t','1');location.href='https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=352&langGb=1&acsTkGb=';return;}\nif(!document.getElementById('hgkend')){var e=document.createElement('p');e.id='hgkend';e.textContent='HGK_END 두 발표 모두 없음';document.body.appendChild(e);S.removeItem(K);}return;}\nif(mg()=='352'&&v&&S.getItem(K+'t')&&!S.getItem(K+'s')&&f('suhumNo')){var x=JSON.parse(v);f('suhumNo').value=x[0];f('korName').value=x[1];f('birthday').value=x[2];S.setItem(K+'s','1');if(window.submitForm)submitForm();else document.frmMain.submit();return;}\nif(/전형유형/.test(t)&&S.getItem(K+'s'))S.removeItem(K);}catch(e){}}\nsetInterval(tick,400);})();"
+     "_recheck_before": "2026-12-18 09:00"
     }
    },
    "verdict_rules": [
     {
      "match": "regex",
      "text": null,
-     "pattern": "HGK_END|찾을\\s*수\\s*없습니다",
+     "pattern": "찾을\\s*수\\s*없습니다",
      "result": "no_match",
      "capture": false
     },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "일치하는\\s*(?:정보|자료|지원자|수험생)가?\\s*없|조회된\\s*(?:정보|내역|자료|데이터)이?가?\\s*없|대상자가\\s*아닙|정확하게\\s*입력|존재하지\\s*않",
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "(?:충원\\s*)?(?:예비|후보)\\s*(?:번호|순위|순번)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
-     "capture": true
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "불합격|아쉽게도|합격자\\s*명단에\\s*없",
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하(?:였|셨)|최초\\s*합격(?!자)|합격\\s*여부\\s*[:：]?\\s*합격",
-     "result": "pass",
-     "capture": false
-    }
-   ]
-  },
-  "skku2": {
-   "univ_id": "skku2",
-   "name": "성균관대학교",
-   "aliases": [
-    "성균관대",
-    "성대"
-   ],
-   "engine": "http",
-   "encoding": "utf-8",
-   "request": {
-    "url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=352&langGb=1&acsTkGb=",
-    "method": "POST",
-    "action_url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do",
-    "fields": {
-     "exam_no": "suhumNo",
-     "name": "korName",
-     "birth6": "birthday"
-    },
-    "const_params": {
-     "_browser": "1",
-     "_b_fill": "[name=suhumNo]=exam_no,[name=korName]=name,[name=birthday]=birth6",
-     "_b_click": "text=조회하기",
-     "_b_done": "불합격|합격(?!자\\s*조회|자\\s*발표|자조회)|명단에|일치|없습니다|기간이",
-     "_b_wait_ms": "20000",
-     "_b_track_re": "(?m)^\\s*(?:지원\\s*)?전형\\s*(?:유형|명|구분)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
-     "_b_dept_re": "(?m)^\\s*(?:모집단위|지원학과|학과|학부\\(과\\))(?:명)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
-     "_stage": "final",
-     "_recheck_before": "2026-12-15 10:10",
-     "_only": "탐구인재,의예,자유전공,글로벌AI,지역인재",
-     "_alt_of": "skku"
-    }
-   },
-   "verdict_rules": [
     {
      "match": "regex",
      "text": null,

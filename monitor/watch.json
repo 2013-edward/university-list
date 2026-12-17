@@ -565,7 +565,8 @@
   "성균관대학교": {
    "학생부종합(성균인재/과학인재)·실기/실적 최초합격자 발표": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59552",
    "학생부종합(탐구인재/성균인재 일부/지역인재) 최초합격자 발표": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59561",
-   "합격자조회(mojipGb=352)": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=352&langGb=1&acsTkGb="
+   "합격자조회(mojipGb=352)": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=352&langGb=1&acsTkGb=",
+   "수시 최초합격자 발표(전 전형, 12.17)": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59563"
   },
   "원광대학교": {
    "최종 합격자(종합 면접미실시·교과·실기·특기)": "https://trs02.uwayapply.com/052PJOBV257567O000RL5O/login",
