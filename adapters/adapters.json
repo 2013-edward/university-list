@@ -2883,7 +2883,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs03.uwayapply.com/038BK6BK7L3G0000005T7B/login",
+    "url": "https://trs03.uwayapply.com/038DK6BK7L3C0000004EBM/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -2892,10 +2892,8 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_only": "종합,창의인재,충남형",
      "_stage": "final",
-     "_recheck_before": "2026-12-17 09:05",
-     "_alt": "koreatech2",
+     "_recheck_before": "2026-12-17 09:15",
      "_browser": "1",
      "_b_js": "(function(){function fx(){try{var a=document.querySelector('[name=APPLYNO]');if(a){a.value=a.value.replace(/^\\s*20\\d\\d\\s*[-_.]\\s*/,'');}}catch(x){}}document.addEventListener('click',fx,true);document.addEventListener('keydown',fx,true);document.addEventListener('submit',fx,true);})();",
      "_b_fill": "[name=NAMEKOR]=name,[name=APPLYNO]=exam_no,[name=BIRTHDATE6]=birth6",
@@ -21011,137 +21009,6 @@
      "_stage": "final",
      "_alt_of": "yongin",
      "_recheck_before": "2026-12-17 08:35"
-    }
-   },
-   "verdict_rules": [
-    {
-     "match": "contains",
-     "text": "조회된 데이터가 없습니다",
-     "pattern": null,
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
-     "capture": true
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
-     "capture": true
-    },
-    {
-     "match": "contains",
-     "text": "불합격",
-     "pattern": null,
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격\\s*하였습니다",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격을 축하",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격하셨습니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격하였습니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격입니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표 기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    }
-   ]
-  },
-  "koreatech2": {
-   "univ_id": "koreatech2",
-   "name": "한국기술교육대학교",
-   "aliases": [
-    "한국기술교육대"
-   ],
-   "engine": "http",
-   "encoding": "utf-8",
-   "request": {
-    "url": "https://trs03.uwayapply.com/038DK6BK7L3C0000004EBM/login",
-    "method": "POST",
-    "action_url": null,
-    "fields": {
-     "name": "NAMEKOR",
-     "exam_no": "APPLYNO",
-     "birth6": "BIRTHDATE6"
-    },
-    "const_params": {
-     "_only": "교과,논술",
-     "_stage": "final",
-     "_alt_of": "koreatech",
-     "_recheck_before": "2026-12-17 09:05",
-     "_browser": "1",
-     "_b_js": "(function(){function fx(){try{var a=document.querySelector('[name=APPLYNO]');if(a){a.value=a.value.replace(/^\\s*20\\d\\d\\s*[-_.]\\s*/,'');}}catch(x){}}document.addEventListener('click',fx,true);document.addEventListener('keydown',fx,true);document.addEventListener('submit',fx,true);})();",
-     "_b_fill": "[name=NAMEKOR]=name,[name=APPLYNO]=exam_no,[name=BIRTHDATE6]=birth6",
-     "_b_click": "a.SEARCH",
-     "_b_done": "조회된\\s*데이터가\\s*없|불합격|합격상태|합격을|예비|기간이\\s*아닙니다|일치하지",
-     "_b_wait_ms": "25000"
     }
    },
    "verdict_rules": [
