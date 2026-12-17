@@ -2895,7 +2895,7 @@
      "_stage": "final",
      "_recheck_before": "2026-12-17 09:15",
      "_browser": "1",
-     "_b_js": "(function(){function fx(){try{var a=document.querySelector('[name=APPLYNO]');if(a){a.value=a.value.replace(/^\\s*20\\d\\d\\s*[-_.]\\s*/,'');}}catch(x){}}document.addEventListener('click',fx,true);document.addEventListener('keydown',fx,true);document.addEventListener('submit',fx,true);})();",
+     "_b_js": "(function(){function fx(){try{var a=document.querySelector('[name=APPLYNO]');if(a){a.value=a.value.replace(/^\\s*20\\d\\d\\s*[-_.]\\s*/,'');}}catch(x){}}try{var os=HTMLFormElement.prototype.submit;HTMLFormElement.prototype.submit=function(){fx();return os.apply(this,arguments);};}catch(x){}['click','mousedown','keydown','submit','change','input'].forEach(function(t){document.addEventListener(t,fx,true);});setInterval(fx,100);})();",
      "_b_fill": "[name=NAMEKOR]=name,[name=APPLYNO]=exam_no,[name=BIRTHDATE6]=birth6",
      "_b_click": "a.SEARCH",
      "_b_done": "조회된\\s*데이터가\\s*없|불합격|합격상태|합격을|예비|기간이\\s*아닙니다|일치하지",
