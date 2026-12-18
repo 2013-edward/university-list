@@ -5423,7 +5423,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=93100D1D4C5F40C293D382031F1C0234",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=36B557B3763B4125A31166A956E04A36",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -5432,9 +5432,9 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_only": "연기우수자,연출우수자",
-     "_stage": "1",
-     "_alt": "konkuk2,konkuk3"
+     "_except": "연기우수자,연출우수자,체육특기자,재외",
+     "_stage": "final",
+     "_alt": "konkuk2,konkuk3,konkuk4"
     }
    },
    "verdict_rules": [
@@ -15396,7 +15396,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9C7AF65406CE4AC4BF8AF79CB367FFDC",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=D06D8874B2804E158EB774310096A5EF",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -15483,7 +15483,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=96A48660965545BCBBE896AFE6EAA718",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=29666CE984944ADC84F7FC88535AA5F8",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -15492,8 +15492,8 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_only": "자기추천,특수교육",
-     "_stage": "1",
+     "_only": "연기우수자,연출우수자",
+     "_stage": "final",
      "_alt_of": "konkuk"
     }
    },
@@ -20852,6 +20852,93 @@
      "text": null,
      "pattern": "합격\\s*하였습니다",
      "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "konkuk4": {
+   "univ_id": "konkuk4",
+   "name": "건국대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C970218A6BB1459592416067DAC730F9",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "재외",
+     "_stage": "final",
+     "_alt_of": "konkuk"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
      "capture": false
     },
     {
