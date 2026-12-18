@@ -1299,7 +1299,7 @@
    "engine": "http",
    "encoding": "euc-kr",
    "request": {
-    "url": "https://trs02.uwayapply.com/052EJOBV257BSA7VVV30PM/login",
+    "url": "https://trs02.uwayapply.com/052GJOBV257BS9VVVV1HU1/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -1308,9 +1308,8 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_only": "면접형",
-     "_stage": "1",
-     "_recheck_before": "2026-11-17 16:00"
+     "_stage": "final",
+     "_except": "실기,특기자,재외"
     }
    },
    "verdict_rules": [
