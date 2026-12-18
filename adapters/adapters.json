@@ -4938,7 +4938,7 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_only": "면접위주교과,기회균형,고운사회,실기우수자,농어촌,특성화고"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
