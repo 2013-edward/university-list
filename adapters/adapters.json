@@ -13328,87 +13328,80 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://apply.ajou.ac.kr/exm/findExmSchedule.action?exmLink.examYy=2027&exmLink.collFg=U1401097&exmLink.scheCd=U1403B11",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=F66F2FA288DB46BE86EDCE1566BE5769",
     "method": "POST",
     "action_url": null,
     "fields": {
-     "birth6": "exmUser.resNo2",
-     "name": "exmUser.korNm",
-     "exam_no": "exmUser.examNo"
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
     },
     "const_params": {
-     "_browser": "1",
-     "_b_fill": "#resNo2=birth6,#korNm=name,#examNo=exam_no",
-     "_b_click": "a[onclick*='onSubmit']",
-     "_b_done": "불합격|합격|예비|일치|없습니다|기간이",
-     "_b_wait_ms": "20000",
-     "_stage": "1",
-     "_except": "고교추천,논술,실기,교과",
-     "_recheck_before": "2026-11-17 16:00"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
     {
-     "match": "regex",
-     "text": null,
-     "pattern": "전형\\s*결과\\s*[:：]?\\s*(?:1\\s*단계\\s*)?불합격|합격자\\s*명단에\\s*없",
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "전형\\s*결과\\s*[:：]?\\s*(?:1\\s*단계\\s*)?합격",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "일치하는\\s*(?:정보|자료|지원자)가?\\s*없|정보가\\s*일치하지|조회된\\s*(?:정보|자료)가\\s*없|존재하지\\s*않",
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
      "result": "no_match",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "1\\s*단계\\s*(?:전형\\s*)?합격(?!자)|면접\\s*대상(?!자\\s*(?:발표|조회|및|고사장))",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*불합격",
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "예비\\s*(?:합격)?\\s*(?:번호|순위|후보)?\\s*[:：]?\\s*(\\d+)",
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
      "result": "waitlist",
      "capture": true
     },
     {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*)?합격|합격을\\s*(?:진심으로\\s*)?축하|합격하셨|합격하였|합격\\s*확인서",
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
      "result": "pass",
      "capture": false
     },
     {
-     "match": "regex",
-     "text": null,
-     "pattern": "불합격",
-     "result": "fail",
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
      "capture": false
     }
    ]
