@@ -3839,7 +3839,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs02.uwayapply.com/052UJOBV25714I7VVUN9SE/login",
+    "url": "https://trs02.uwayapply.com/052YJOBV25714HNVVUKC54/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -3848,9 +3848,7 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_only": "실기",
-     "_alt": "snut2",
-     "_recheck_before": "2026-11-24 15:20"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -3859,131 +3857,6 @@
      "text": "조회된 데이터가 없습니다",
      "pattern": null,
      "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
-     "capture": true
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
-     "capture": true
-    },
-    {
-     "match": "contains",
-     "text": "불합격",
-     "pattern": null,
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격\\s*하였습니다",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격을 축하",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격하셨습니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격하였습니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격입니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표 기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    }
-   ]
-  },
-  "snut2": {
-   "univ_id": "snut2",
-   "name": "서울과학기술대학교",
-   "aliases": [
-    "서울과학기술대"
-   ],
-   "engine": "http",
-   "encoding": "utf-8",
-   "request": {
-    "url": "https://trs02.uwayapply.com/052XJOBV25714HO000LPN4/login",
-    "method": "POST",
-    "action_url": null,
-    "fields": {
-     "name": "NAMEKOR",
-     "exam_no": "APPLYNO",
-     "birth6": "BIRTHDATE6"
-    },
-    "const_params": {
-     "_except": "실기,교과,논술,고교추천",
-     "_stage": "1",
-     "_alt_of": "snut",
-     "_recheck_before": "2026-11-24 15:20"
-    }
-   },
-   "verdict_rules": [
-    {
-     "match": "contains",
-     "text": "조회된 데이터가 없습니다",
-     "pattern": null,
-     "result": "fail",
      "capture": false
     },
     {
