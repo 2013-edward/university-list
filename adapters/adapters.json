@@ -5900,17 +5900,17 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://ibsiweb.hongik.ac.kr/ss_object_interview.jsp",
+    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_first.jsp",
     "method": "POST",
-    "action_url": "https://ibsiweb.hongik.ac.kr/ss_object_interview2.jsp",
+    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_first2.jsp",
     "fields": {
      "exam_no": "p_jubsu",
      "birth6": "p_birth"
     },
     "const_params": {
-     "_only": "미술우수자,농어촌",
-     "_stage": "1",
-     "_alt": "hongik2,hongik3"
+     "_stage": "final",
+     "_alt": "hongik2,hongik3",
+     "_except": "공연예술,체육우수자"
     }
    },
    "verdict_rules": [
@@ -6620,7 +6620,8 @@
     },
     "const_params": {
      "_only": "공연예술",
-     "_alt_of": "hongik"
+     "_alt_of": "hongik",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -6695,7 +6696,8 @@
     },
     "const_params": {
      "_only": "체육우수자",
-     "_alt_of": "hongik"
+     "_alt_of": "hongik",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
