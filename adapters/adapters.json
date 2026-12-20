@@ -18776,7 +18776,7 @@
      "match": "contains",
      "text": "조회된 데이터가 없습니다",
      "pattern": null,
-     "result": "no_match",
+     "result": "fail",
      "capture": false
     },
     {
