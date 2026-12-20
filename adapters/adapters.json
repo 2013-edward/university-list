@@ -20072,7 +20072,8 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_stage": "final"
+     "_stage": "final",
+     "_try": "kangwon_gw,kangwon_sc"
     }
    },
    "verdict_rules": [
@@ -20207,7 +20208,8 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_stage": "final"
+     "_stage": "final",
+     "_try": "kangwon,kangwon_sc"
     }
    },
    "verdict_rules": [
@@ -20337,7 +20339,8 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_stage": "final"
+     "_stage": "final",
+     "_try": "kangwon,kangwon_gw"
     }
    },
    "verdict_rules": [
