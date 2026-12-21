@@ -1572,7 +1572,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs03.uwayapply.com/0529JOBV2575AU8000KC54/login",
+    "url": "https://trs03.uwayapply.com/038BK6BK6LF00000005T7B/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -1581,9 +1581,7 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_only": "큰사람,지역인재,SW인재,사회통합,특성화고",
-     "_stage": "1",
-     "_recheck_before": "2026-11-24 08:36"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -1591,14 +1589,14 @@
      "match": "contains",
      "text": "조회된 데이터가 없습니다",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
-     "result": "fail",
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
      "capture": false
     },
     {
@@ -1611,9 +1609,9 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
-     "result": "pass",
-     "capture": false
+     "pattern": "후보\\s*(?:순위|번호)\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
     },
     {
      "match": "regex",
@@ -1621,6 +1619,13 @@
      "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
      "result": "waitlist",
      "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "fail",
+     "capture": false
     },
     {
      "match": "contains",
