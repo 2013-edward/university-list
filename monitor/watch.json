@@ -181,7 +181,8 @@
   "부산외국어대학교": "https://enter.bufs.ac.kr/",
   "육군사관학교": "https://www.kma.ac.kr",
   "중원대학교": "https://ipsi.jwu.ac.kr/",
-  "강서대학교": "http://entrance.gangseo.ac.kr/kcui/boardList?menuCode=MC0801"
+  "강서대학교": "http://entrance.gangseo.ac.kr/kcui/boardList?menuCode=MC0801",
+  "국립순천대학교": "https://www.scnu.ac.kr/SCNU/main.do"
  },
  "seen": {
   "건국대학교": {
@@ -965,6 +966,9 @@
   },
   "남부대학교": {
    "수시 합격자 발표 및 예치금 등록(전 전형, 충원 포함)": "https://trs03.uwayapply.com/038AK6BK73H3VVVVVV5UH0/login"
+  },
+  "국립순천대학교": {
+   "수시 최초합격자 발표(12.18~12.23)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=BA92FD20FA"
   }
  }
 }
