@@ -12423,7 +12423,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=5B1D7D23BD",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=4D5BC0C406D74434B86B9A0A1463A6DF",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -12432,9 +12432,10 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_except": "종합,평생학습,재직자,군사,지역인재,지역의사,지역기회균형",
+     "_except": "평생학습,재직자",
      "_stage": "final",
-     "_alt": "chosun2,chosun3"
+     "_alt": "chosun3",
+     "_try": "chosun2"
     }
    },
    "verdict_rules": [
@@ -12510,7 +12511,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=55C71E9C1A",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=DD32392FDCB94AC0B8CF3D951E064A2D",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -12519,10 +12520,8 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_alt_of": "chosun",
      "_stage": "final",
-     "_only": "종합,군사,지역인재,지역의사,지역기회균형",
-     "_recheck_before": "2026-12-21 08:30"
+     "_alt_of": "chosun"
     }
    },
    "verdict_rules": [
