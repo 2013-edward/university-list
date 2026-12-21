@@ -15514,7 +15514,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B423245165984810BE7DA4581248A059",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A8D8E5DFABB44713A9B1936B250016FF",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -15523,10 +15523,7 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_except": "안성,잠재력,사회통합",
-     "_stage": "final",
-     "_alt": "hknu2",
-     "_recheck_before": "2026-12-18 07:58"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -17674,94 +17671,6 @@
     }
    ]
   },
-  "hknu2": {
-   "univ_id": "hknu2",
-   "name": "한경국립대학교",
-   "aliases": [],
-   "engine": "http",
-   "encoding": "utf-8",
-   "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B3AEBDA891974F63A600900D85470C9B",
-    "method": "POST",
-    "action_url": null,
-    "fields": {
-     "name": "StuName",
-     "exam_no": "ExamNo",
-     "birth6": "SSN1"
-    },
-    "const_params": {
-     "_only": "안성,잠재력,사회통합",
-     "_stage": "final",
-     "_alt_of": "hknu",
-     "_recheck_before": "2026-12-18 07:58"
-    }
-   },
-   "verdict_rules": [
-    {
-     "match": "contains",
-     "text": "발표 대상자가 아닙니다",
-     "pattern": null,
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
-     "capture": true
-    },
-    {
-     "match": "contains",
-     "text": "불합격",
-     "pattern": null,
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격을 축하",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격하셨습니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격하였습니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "합격입니다",
-     "pattern": null,
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표 기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    }
-   ]
-  },
   "seoil2": {
    "univ_id": "seoil2",
    "name": "서일대학교",
@@ -19358,6 +19267,183 @@
      "text": null,
      "pattern": "합격\\s*하였습니다",
      "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "chungbuk": {
+   "univ_id": "chungbuk",
+   "name": "충북대학교",
+   "aliases": [
+    "충북대",
+    "국립충북대학교",
+    "국립충북대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E7F8257CC14B4247BA2953F40C696E58",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "tukorea": {
+   "univ_id": "tukorea",
+   "name": "한국공학대학교",
+   "aliases": [
+    "한국공학대",
+    "한국공대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=BA59B0A305CD42E2B0F395DDF7844DCC",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
      "capture": false
     },
     {
