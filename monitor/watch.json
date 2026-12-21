@@ -78,7 +78,7 @@
   "건국대학교(글로컬)": "https://enter.kku.ac.kr/",
   "우석대학교": "https://www.woosuk.ac.kr/",
   "홍익대학교": "https://www.hongik.ac.kr/kr/admission/notice-admission.do",
-  "총신대학교": "https://dept.csu.ac.kr/gate",
+  "총신대학교": "https://admission.csu.ac.kr/",
   "한국항공대학교": "https://ibhak.kau.ac.kr/",
   "연세대학교(미래)": "https://admission.yonsei.ac.kr/mirae/admission/html/main/main.asp",
   "서울과학기술대학교": "https://admission.seoultech.ac.kr/",
@@ -974,6 +974,9 @@
   },
   "국립순천대학교": {
    "수시 최초합격자 발표(12.18~12.23)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=BA92FD20FA"
+  },
+  "총신대학교": {
+   "수시모집 합격자 조회(최종, 12.18)": "https://haksa.csu.ac.kr/Haksa/Ibsi/Daehag/ibsi_2027/susi_habgyeog_gaein_johoe_2027/susi_habgyeog_gaein_login.jsp"
   }
  }
 }
