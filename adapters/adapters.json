@@ -5164,6 +5164,13 @@
     {
      "match": "regex",
      "text": null,
+     "pattern": "합격\\s*여부(?:(?!불합격|예비|후보|합격\\s*여부)[\\s\\S]){1,150}?(?<![가-힣])합격(?![가-힣]|\\s*[,/／])",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
      "pattern": "일치하는\\s*(?:자료|정보|내역)가?\\s*없|조회(?:된|할)\\s*(?:자료|정보|내역|결과)가?\\s*없|존재하지\\s*않|정확(?:히|하게)\\s*입력|지원\\s*내역이?\\s*없",
      "result": "no_match",
      "capture": false
