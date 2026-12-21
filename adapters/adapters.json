@@ -961,7 +961,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs02.uwayapply.com/052CJOBV2578RDVVVV4FLB/login",
+    "url": "https://trs02.uwayapply.com/052EJOBV2578RDNVVV30PM/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -970,8 +970,8 @@
      "birth6": "BIRTHDATE6"
     },
     "const_params": {
-     "_only": "종합,학교생활우수자",
-     "_stage": "1"
+     "_stage": "final",
+     "_try": "hallym2"
     }
    },
    "verdict_rules": [
@@ -979,7 +979,7 @@
      "match": "contains",
      "text": "조회된 데이터가 없습니다",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -1718,8 +1718,7 @@
      "_b_wait_ms": "20000",
      "_b_track_re": "(?m)^\\s*(?:지원\\s*)?전형\\s*(?:유형|명|구분)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
      "_b_dept_re": "(?m)^\\s*(?:모집단위|지원학과|학과|학부\\(과\\))(?:명)?\\s*[:：]?\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
-     "_stage": "1",
-     "_recheck_before": "2026-11-30 14:50"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -12143,13 +12142,12 @@
     },
     "const_params": {
      "_browser": "1",
-     "_b_js": "(function(){function go(){try{if(document.getElementById('apctNo'))return;var k='_hgk_clicked';if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a,button,li');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(t.length<25&&/합격자조회|합격자발표|합격조회|합격여부/.test(t)){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_js": "(function(){var K='_hgk_fin';function lab(e){var i=e.querySelector&&e.querySelector('img');return ((e.textContent||'')+' '+(e.title||'')+' '+(e.value||'')+' '+(i?(i.alt||'')+' '+(i.title||''):'')).replace(/\\s+/g,'');}function go(){try{if(document.querySelector('#apctNo')){sessionStorage.removeItem(K);return;}if(!document.body||document.getElementById('hgk_diag'))return;if(/불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))|결과\\s*확인\\s*(?:합격|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]/.test(document.body.innerText||''))return;var tried=JSON.parse(sessionStorage.getItem(K)||'[]');var es=[].slice.call(document.querySelectorAll('a,button,input[type=button],[onclick]')),all=[];for(var i=0;i<es.length;i++){var t=lab(es[i]);if(!t||t.length>30)continue;all.push(t);if(!/합격/.test(t)||/1단계|일단계|등록|포기|취소|신청|동의|제출|저장|삭제|환불|납부|출력|증명|통지서|안내|유의/.test(t))continue;var key=t+'|'+i;if(tried.indexOf(key)>=0)continue;tried.push(key);sessionStorage.setItem(K,JSON.stringify(tried));es[i].click();return;}var n=+(sessionStorage.getItem(K+'n')||0)+1;sessionStorage.setItem(K+'n',n);if(n>4){sessionStorage.removeItem(K+'n');var p=document.createElement('p');p.id='hgk_diag';p.textContent='HGK_MENU: '+all.filter(function(v,j){return all.indexOf(v)===j;}).slice(0,40).join(' / ');document.body.appendChild(p);}}catch(e){}}setInterval(go,1000);})();",
      "_b_fill": "#apctNo=exam_no,#stdNm=name,#bthDt=birth8",
      "_b_click": "button:has-text('LOGIN')",
-     "_b_done": "불합격|합격|예비|일치|없습니다|기간이",
-     "_b_wait_ms": "25000",
-     "_stage": "1",
-     "_recheck_before": "2026-11-17 16:00"
+     "_b_done": "불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))\\s*[:：]?\\s*(?:합격|최|충원|추가|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]|일치하|없습니다|기간이|HGK_MENU",
+     "_b_wait_ms": "30000",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -12170,8 +12168,8 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?불합격",
-     "result": "fail",
+     "pattern": "(?<!단계)(?<!단계\\s)합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*|최종\\s*|충원\\s*|추가\\s*)?합격(?!자|\\s*여부)|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))",
+     "result": "pass",
      "capture": false
     },
     {
@@ -12184,15 +12182,15 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?합격|1단계\\s*합격(?!자)|면접\\s*대상(?!자\\s*(?:발표|조회|및|고사장))|합격을\\s*(?:진심으로\\s*)?축하|합격하셨|합격하였",
-     "result": "pass",
+     "pattern": "불합격",
+     "result": "fail",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "불합격",
-     "result": "fail",
+     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하[였셨]",
+     "result": "pass",
      "capture": false
     }
    ]
@@ -12216,13 +12214,12 @@
     },
     "const_params": {
      "_browser": "1",
-     "_b_js": "(function(){function go(){try{if(document.getElementById('apctNo'))return;var k='_hgk_clicked';if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a,button,li');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(t.length<25&&/합격자조회|합격자발표|합격조회|합격여부/.test(t)){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_js": "(function(){var K='_hgk_fin';function lab(e){var i=e.querySelector&&e.querySelector('img');return ((e.textContent||'')+' '+(e.title||'')+' '+(e.value||'')+' '+(i?(i.alt||'')+' '+(i.title||''):'')).replace(/\\s+/g,'');}function go(){try{if(document.querySelector('#apctNo')){sessionStorage.removeItem(K);return;}if(!document.body||document.getElementById('hgk_diag'))return;if(/불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))|결과\\s*확인\\s*(?:합격|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]/.test(document.body.innerText||''))return;var tried=JSON.parse(sessionStorage.getItem(K)||'[]');var es=[].slice.call(document.querySelectorAll('a,button,input[type=button],[onclick]')),all=[];for(var i=0;i<es.length;i++){var t=lab(es[i]);if(!t||t.length>30)continue;all.push(t);if(!/합격/.test(t)||/1단계|일단계|등록|포기|취소|신청|동의|제출|저장|삭제|환불|납부|출력|증명|통지서|안내|유의/.test(t))continue;var key=t+'|'+i;if(tried.indexOf(key)>=0)continue;tried.push(key);sessionStorage.setItem(K,JSON.stringify(tried));es[i].click();return;}var n=+(sessionStorage.getItem(K+'n')||0)+1;sessionStorage.setItem(K+'n',n);if(n>4){sessionStorage.removeItem(K+'n');var p=document.createElement('p');p.id='hgk_diag';p.textContent='HGK_MENU: '+all.filter(function(v,j){return all.indexOf(v)===j;}).slice(0,40).join(' / ');document.body.appendChild(p);}}catch(e){}}setInterval(go,1000);})();",
      "_b_fill": "#apctNo=exam_no,#stdNm=name,#bthDt=birth8",
      "_b_click": "button:has-text('LOGIN')",
-     "_b_done": "불합격|합격|예비|일치|없습니다|기간이",
-     "_b_wait_ms": "25000",
-     "_stage": "1",
-     "_recheck_before": "2026-11-17 16:00"
+     "_b_done": "불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))\\s*[:：]?\\s*(?:합격|최|충원|추가|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]|일치하|없습니다|기간이|HGK_MENU",
+     "_b_wait_ms": "30000",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -12243,8 +12240,8 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?불합격",
-     "result": "fail",
+     "pattern": "(?<!단계)(?<!단계\\s)합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*|최종\\s*|충원\\s*|추가\\s*)?합격(?!자|\\s*여부)|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))",
+     "result": "pass",
      "capture": false
     },
     {
@@ -12257,15 +12254,15 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?합격|1단계\\s*합격(?!자)|면접\\s*대상(?!자\\s*(?:발표|조회|및|고사장))|합격을\\s*(?:진심으로\\s*)?축하|합격하셨|합격하였",
-     "result": "pass",
+     "pattern": "불합격",
+     "result": "fail",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "불합격",
-     "result": "fail",
+     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하[였셨]",
+     "result": "pass",
      "capture": false
     }
    ]
@@ -13776,8 +13773,7 @@
      "_b_click": "form[action*='admin-post'] button[type=submit]",
      "_b_done": "불합격|합격(?!자\\s*발표)|일치|없습니다|확인|기간이",
      "_b_wait_ms": "20000",
-     "_stage": "1",
-     "_only": "일반,반도체"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -13798,14 +13794,21 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "1\\s*단계\\s*(?:전형\\s*)?불합격|불합격",
+     "pattern": "(?:예비|후보)\\s*(?:합격)?\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "불합격",
      "result": "fail",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "1\\s*단계\\s*(?:전형\\s*)?합격(?!자)|합격하였|합격하셨|합격을\\s*(?:진심으로\\s*)?축하",
+     "pattern": "최종\\s*합격(?!자)|합격하였|합격하셨|합격을\\s*(?:진심으로\\s*)?축하",
      "result": "pass",
      "capture": false
     }
@@ -16450,12 +16453,12 @@
     },
     "const_params": {
      "_browser": "1",
-     "_b_js": "(function(){function go(){try{if(document.getElementById('apctNo'))return;var k='_hgk_clicked';if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a,button,li');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(t.length<25&&/합격자조회|합격자발표|합격조회|합격여부/.test(t)){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_js": "(function(){var K='_hgk_fin';function lab(e){var i=e.querySelector&&e.querySelector('img');return ((e.textContent||'')+' '+(e.title||'')+' '+(e.value||'')+' '+(i?(i.alt||'')+' '+(i.title||''):'')).replace(/\\s+/g,'');}function go(){try{if(document.querySelector('#apctNo')){sessionStorage.removeItem(K);return;}if(!document.body||document.getElementById('hgk_diag'))return;if(/불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))|결과\\s*확인\\s*(?:합격|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]/.test(document.body.innerText||''))return;var tried=JSON.parse(sessionStorage.getItem(K)||'[]');var es=[].slice.call(document.querySelectorAll('a,button,input[type=button],[onclick]')),all=[];for(var i=0;i<es.length;i++){var t=lab(es[i]);if(!t||t.length>30)continue;all.push(t);if(!/합격/.test(t)||/1단계|일단계|등록|포기|취소|신청|동의|제출|저장|삭제|환불|납부|출력|증명|통지서|안내|유의/.test(t))continue;var key=t+'|'+i;if(tried.indexOf(key)>=0)continue;tried.push(key);sessionStorage.setItem(K,JSON.stringify(tried));es[i].click();return;}var n=+(sessionStorage.getItem(K+'n')||0)+1;sessionStorage.setItem(K+'n',n);if(n>4){sessionStorage.removeItem(K+'n');var p=document.createElement('p');p.id='hgk_diag';p.textContent='HGK_MENU: '+all.filter(function(v,j){return all.indexOf(v)===j;}).slice(0,40).join(' / ');document.body.appendChild(p);}}catch(e){}}setInterval(go,1000);})();",
      "_b_fill": "#apctNo=exam_no,#stdNm=name,#bthDt=birth8,#apctPwd=birth8",
      "_b_click": "button:has-text('LOGIN')",
-     "_b_done": "불합격|합격|예비|일치|없습니다|기간이",
-     "_b_wait_ms": "25000",
-     "_stage": "1"
+     "_b_done": "불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))\\s*[:：]?\\s*(?:합격|최|충원|추가|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]|일치하|없습니다|기간이|HGK_MENU",
+     "_b_wait_ms": "30000",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -16476,8 +16479,8 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?불합격",
-     "result": "fail",
+     "pattern": "(?<!단계)(?<!단계\\s)합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*|최종\\s*|충원\\s*|추가\\s*)?합격(?!자|\\s*여부)|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))",
+     "result": "pass",
      "capture": false
     },
     {
@@ -16490,15 +16493,15 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?합격|1단계\\s*합격(?!자)|면접\\s*대상(?!자\\s*(?:발표|조회|및|고사장))|합격을\\s*(?:진심으로\\s*)?축하|합격하셨|합격하였",
-     "result": "pass",
+     "pattern": "불합격",
+     "result": "fail",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "불합격",
-     "result": "fail",
+     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하[였셨]",
+     "result": "pass",
      "capture": false
     }
    ]
@@ -16522,12 +16525,12 @@
     },
     "const_params": {
      "_browser": "1",
-     "_b_js": "(function(){function go(){try{if(document.getElementById('apctNo'))return;var k='_hgk_clicked';if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a,button,li');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(t.length<25&&/합격자조회|합격자발표|합격조회|합격여부/.test(t)){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_js": "(function(){var K='_hgk_fin';function lab(e){var i=e.querySelector&&e.querySelector('img');return ((e.textContent||'')+' '+(e.title||'')+' '+(e.value||'')+' '+(i?(i.alt||'')+' '+(i.title||''):'')).replace(/\\s+/g,'');}function go(){try{if(document.querySelector('#apctNo')){sessionStorage.removeItem(K);return;}if(!document.body||document.getElementById('hgk_diag'))return;if(/불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))|결과\\s*확인\\s*(?:합격|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]/.test(document.body.innerText||''))return;var tried=JSON.parse(sessionStorage.getItem(K)||'[]');var es=[].slice.call(document.querySelectorAll('a,button,input[type=button],[onclick]')),all=[];for(var i=0;i<es.length;i++){var t=lab(es[i]);if(!t||t.length>30)continue;all.push(t);if(!/합격/.test(t)||/1단계|일단계|등록|포기|취소|신청|동의|제출|저장|삭제|환불|납부|출력|증명|통지서|안내|유의/.test(t))continue;var key=t+'|'+i;if(tried.indexOf(key)>=0)continue;tried.push(key);sessionStorage.setItem(K,JSON.stringify(tried));es[i].click();return;}var n=+(sessionStorage.getItem(K+'n')||0)+1;sessionStorage.setItem(K+'n',n);if(n>4){sessionStorage.removeItem(K+'n');var p=document.createElement('p');p.id='hgk_diag';p.textContent='HGK_MENU: '+all.filter(function(v,j){return all.indexOf(v)===j;}).slice(0,40).join(' / ');document.body.appendChild(p);}}catch(e){}}setInterval(go,1000);})();",
      "_b_fill": "#apctNo=exam_no,#stdNm=name,#bthDt=birth8,#apctPwd=birth8",
      "_b_click": "button:has-text('LOGIN')",
-     "_b_done": "불합격|합격|예비|일치|없습니다|기간이",
-     "_b_wait_ms": "25000",
-     "_stage": "1"
+     "_b_done": "불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))\\s*[:：]?\\s*(?:합격|최|충원|추가|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]|일치하|없습니다|기간이|HGK_MENU",
+     "_b_wait_ms": "30000",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -16548,8 +16551,8 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?불합격",
-     "result": "fail",
+     "pattern": "(?<!단계)(?<!단계\\s)합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*|최종\\s*|충원\\s*|추가\\s*)?합격(?!자|\\s*여부)|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))",
+     "result": "pass",
      "capture": false
     },
     {
@@ -16562,15 +16565,15 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "합격\\s*여부\\s*[:：]?\\s*(?:1\\s*단계\\s*)?합격|1단계\\s*합격(?!자)|면접\\s*대상(?!자\\s*(?:발표|조회|및|고사장))|합격을\\s*(?:진심으로\\s*)?축하|합격하셨|합격하였",
-     "result": "pass",
+     "pattern": "불합격",
+     "result": "fail",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "불합격",
-     "result": "fail",
+     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하[였셨]",
+     "result": "pass",
      "capture": false
     }
    ]
@@ -16683,14 +16686,14 @@
     },
     "const_params": {
      "_browser": "1",
-     "_b_js": "(function(){function go(){try{var k='_hgk_knue';if(document.getElementById('S_SUHEOM_NO')){sessionStorage.removeItem(k);return;}if(sessionStorage.getItem(k))return;var as=document.querySelectorAll('a');for(var i=0;i<as.length;i++){var t=(as[i].textContent||'').replace(/\\s+/g,'');if(/1단계합격조회|합격조회|합격자조회/.test(t)&&t.length<20){sessionStorage.setItem(k,'1');as[i].click();return;}}}catch(e){}}setInterval(go,800);})();",
+     "_b_js": "(function(){var K='_hgk_fin';function lab(e){var i=e.querySelector&&e.querySelector('img');return ((e.textContent||'')+' '+(e.title||'')+' '+(e.value||'')+' '+(i?(i.alt||'')+' '+(i.title||''):'')).replace(/\\s+/g,'');}function go(){try{if(document.querySelector('#S_SUHEOM_NO')){sessionStorage.removeItem(K);return;}if(!document.body||document.getElementById('hgk_diag'))return;if(/불합격|합격\\s*여부(?!\\s*(?:조회|확인|발표|안내))|결과\\s*확인\\s*(?:합격|예비|후보)|예비\\s*(?:번호|순위|합격)?\\s*[:：]?\\s*\\d|최(?:초|종)\\s*합격(?!자|\\s*(?:조회|확인|발표|여부|증|통지|안내|유의))|합격을\\s*축하|합격하[였셨]/.test(document.body.innerText||''))return;var tried=JSON.parse(sessionStorage.getItem(K)||'[]');var es=[].slice.call(document.querySelectorAll('a,button,input[type=button],[onclick]')),all=[];for(var i=0;i<es.length;i++){var t=lab(es[i]);if(!t||t.length>30)continue;all.push(t);if(!/합격/.test(t)||/1단계|일단계|등록|포기|취소|신청|동의|제출|저장|삭제|환불|납부|출력|증명|통지서|안내|유의/.test(t))continue;var key=t+'|'+i;if(tried.indexOf(key)>=0)continue;tried.push(key);sessionStorage.setItem(K,JSON.stringify(tried));es[i].click();return;}var n=+(sessionStorage.getItem(K+'n')||0)+1;sessionStorage.setItem(K+'n',n);if(n>4){sessionStorage.removeItem(K+'n');var p=document.createElement('p');p.id='hgk_diag';p.textContent='HGK_MENU: '+all.filter(function(v,j){return all.indexOf(v)===j;}).slice(0,40).join(' / ');document.body.appendChild(p);}}catch(e){}}setInterval(go,1000);})();",
      "_b_fill": "#S_SUHEOM_NO=exam_no,#S_NAME=name,#S_BIRTH=birth8",
      "_b_click": "input[value='로그인']",
-     "_b_done": "결과\\s*확인\\s*(?:불합격|(?:제?\\s*1\\s*단계\\s*)?합격)|발표기간 또는 대상자가 아닙니다|일치하지 않습니다",
+     "_b_done": "결과\\s*확인\\s*(?:불합격|예비|후보|(?:최초\\s*|최종\\s*)?합격)|발표기간 또는 대상자가 아닙니다|일치하지 않습니다|HGK_MENU",
      "_b_wait_ms": "30000",
      "_b_track_re": "(?m)^\\s*전형명\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
      "_b_dept_re": "(?m)^\\s*모집단위\\s*(?:\\n\\s*)?([^\\n]*[가-힣][^\\n]*)$",
-     "_stage": "1"
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -16711,15 +16714,22 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "결과\\s*확인\\s*불합격",
-     "result": "fail",
+     "pattern": "결과\\s*확인\\s*(?:최초\\s*|최종\\s*|충원\\s*)?합격(?!자)",
+     "result": "pass",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
-     "pattern": "결과\\s*확인\\s*(?:제?\\s*1\\s*단계\\s*)?합격",
-     "result": "pass",
+     "pattern": "결과\\s*확인\\s*(?:불합격\\s*)?[\\(（]?\\s*(?:예비|후보)\\s*(?:합격)?\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "결과\\s*확인\\s*불합격",
+     "result": "fail",
      "capture": false
     }
    ]
@@ -19227,6 +19237,127 @@
      "text": "불합격",
      "pattern": null,
      "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "hallym2": {
+   "univ_id": "hallym2",
+   "name": "한림대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs02.uwayapply.com/052BJOBV2578RE00005T7B/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_alt_of": "hallym"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
      "capture": false
     },
     {
