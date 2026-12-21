@@ -311,7 +311,8 @@
    "재외국민 최초합격(서울, 대상 아님)": "https://trs02.uwayapply.com/052EJOBV24RU197VVV30PM",
    "재외국민 최초합격(천안, 대상 아님)": "https://trs02.uwayapply.com/0521JOBV24RT9R8000Q7JO",
    "천안캠퍼스 최초합격자 발표(모든 전형, 입학처 버튼)": "https://trs02.uwayapply.com/038TK6BK9O9C000000ONEE/login",
-   "최초합격자 발표 및 문서등록 [모든 전형]": "https://trs02.uwayapply.com/038TK6BK9O9C000000ONEE"
+   "최초합격자 발표 및 문서등록 [모든 전형]": "https://trs02.uwayapply.com/038TK6BK9O9C000000ONEE",
+   "재외국민 최초합격자 발표(대상 아님)": "https://trs02.uwayapply.com/038FK6BEJ0KG0000002VG1/login"
   },
   "서울대학교": {
    "일반전형·기회균형 1단계 (11.20)": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=179642",
@@ -344,7 +345,8 @@
    "2027 수시모집 최초합격자 발표 안내": "https://ipsi.semyung.ac.kr/cop/bbs/BBSMSTR_000000000350/selectBoardArticle.do?nttId=487602",
    "한의예과 등 최초합격자 발표 안내(12.17 10시)": "https://ipsi.semyung.ac.kr/cop/bbs/BBSMSTR_000000000350/selectBoardArticle.do?nttId=489381",
    "수시 충원합격자 발표 및 등록 안내": "https://ipsi.semyung.ac.kr/cop/bbs/BBSMSTR_000000000350/selectBoardArticle.do?nttId=489410",
-   "최초합격자 발표 일정/등록 안내": "https://ipsi.semyung.ac.kr/cop/bbs/BBSMSTR_000000000350/selectBoardArticle.do?nttId=489399"
+   "최초합격자 발표 일정/등록 안내": "https://ipsi.semyung.ac.kr/cop/bbs/BBSMSTR_000000000350/selectBoardArticle.do?nttId=489399",
+   "수시모집 최초합격자 발표 일정": "https://www.semyung.ac.kr/cop/bbs/BBSMSTR_000000000350/selectBoardArticle.do?nttId=489399"
   },
   "세종대학교": {
    "실기/실적 최초합격자": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=94A466D410",
@@ -353,7 +355,8 @@
    "세종인재(면접형) 1단계 합격자 발표 공지": "https://ipsi.sejong.ac.kr/ipsi/early/notice.do?mode=view&articleNo=2799",
    "수시 합격자 발표 안내(교과·종합·논술 12.18 17시 예정)": "https://ipsi.sejong.ac.kr/ipsi/early/notice-candidates.do",
    "수시 최초합격자 발표(12.18 15:00)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=15D4F02C523343EBB2EC397BAF51F76C",
-   "수시모집 합격자 조회 및 문서등록 안내": "https://ipsi.sejong.ac.kr/ipsi/early/notice.do?mode=view&articleNo=2824"
+   "수시모집 합격자 조회 및 문서등록 안내": "https://ipsi.sejong.ac.kr/ipsi/early/notice.do?mode=view&articleNo=2824",
+   "수시모집 합격자 발표 목록(12.18)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=E9B67AFA2C"
   },
   "숙명여자대학교": {
    "예능창의인재 최종합격자": "https://admission.sookmyung.ac.kr/admission/html/counsel/noticeView.asp?p_board_idx=54672",
@@ -368,7 +371,8 @@
   },
   "안양대학교": {
    "수시 최종 합격자 발표": "https://trs03.uwayapply.com/0384K6BK8TAVVVVVVUONEE/login",
-   "2027 수시 최종 합격자 발표": "https://trs03.uwayapply.com/0384K6BK8TAVVVVVVUONEE/login"
+   "2027 수시 최종 합격자 발표": "https://trs03.uwayapply.com/0384K6BK8TAVVVVVVUONEE/login",
+   "수시 합격자 발표 및 문서등록(입학처 버튼)": "https://trs03.uwayapply.com/0385K6BK8TAS000000N9SE/login"
   },
   "연세대학교(서울)": {
    "최종합격자 [논술,국제인재,기회균형,체육인재,특수교육]": "https://www2.yonsei.ac.kr/entrance/2027/susi/pass_susi_fin_AACCBDBHCJ_J/pass.asp",
@@ -517,7 +521,8 @@
    "재외국민 1단계(대상 아님)": "https://trs03.uwayapply.com/038XK6BEE5I4000000LPN4/login",
    "합격자 안내사항": "https://iphak.inje.ac.kr/board/view.asp?m=6&m2=1&part=1&idx=2788&page=1",
    "합격자 조회[학생용]": "https://trs03.uwayapply.com/038OK6BK58TVVVVVVURMFD/login",
-   "합격자 조회(학생용)": "https://trs03.uwayapply.com/038YK6BEE5I3VVVVVUKC54"
+   "합격자 조회(학생용)": "https://trs03.uwayapply.com/038YK6BEE5I3VVVVVUKC54",
+   "수시 최초합격자 발표 및 온라인 문서등록(학생용, 12.21)": "https://trs03.uwayapply.com/038PK6BK58TS000000RL5O/login"
   },
   "KAIST": {
    "2027학년도 Regular Admission 1단계 합격자 조회": "https://admission.kaist.ac.kr/undergraduate/notice/sub03#2285"
@@ -689,7 +694,8 @@
   "평택대학교": {
    "수시 최초합격자": "https://trs01.uwayapply.com/038AK6BK8RP3VVVVVV5UH0/login",
    "실기고사 응시확인서(대상 아님)": "https://trs01.uwayapply.com/0529JQ9HIS8PNI8000KC54",
-   "(확인 못 함) 입학처 새 조회 화면": "https://trs01.uwayapply.com/038BK6BK8RP00000005T7B/login"
+   "(확인 못 함) 입학처 새 조회 화면": "https://trs01.uwayapply.com/038BK6BK8RP00000005T7B/login",
+   "수시모집 합격자 조회 및 문서등록(입학처 버튼)": "https://trs01.uwayapply.com/038BK6BK8RP00000005T7B/login"
   },
   "동국대학교(경주)": {
    "학생부종합 1단계": "https://ipsi.dongguk.ac.kr/article/notice/detail/112351",
@@ -804,7 +810,8 @@
    "합격자 조회(mncapro) 2": "https://r4-pass02.mncapro.com/ysc/pass/pass.php?CODE=WVU1SFdVRTJWK1JHbjcxUUVzMDJORnJmNGVGbXM5M3oxZFpHYXdNeFhxaz0=",
    "지원/합격 조회(네이버 단축주소)": "https://m.site.naver.com/2fW6X",
    "수시2차 합격자 발표 안내": "https://ipsi.ysc.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN042&mode=view&mgr_seq=25&board_seq=243910",
-   "수시2차 합격자 조회(mncapro, 직접 확인)": "https://r4-pass02.mncapro.com/ysc/pass/pass.php?CODE=YWhOa1RtVEt6N1VlTStsd3FjZVdidWVBb2pyWXpEUTZHREFkQTRqTDVNbz0="
+   "수시2차 합격자 조회(mncapro, 직접 확인)": "https://r4-pass02.mncapro.com/ysc/pass/pass.php?CODE=YWhOa1RtVEt6N1VlTStsd3FjZVdidWVBb2pyWXpEUTZHREFkQTRqTDVNbz0=",
+   "수시 1,2차 추가합격자 발표 안내": "https://ipsi.ysc.ac.kr/ipsi/CMS/Board/Board.do?mCode=MN042&mode=view&mgr_seq=25&board_seq=243920"
   },
   "동서울대학교": {
    "수시 1차 합격자 조회": "https://r4-pass.mncapro.com/du/pass/pass.php?CODE=MDRiTnZ0dEJvQ0Z4T1l3Y2xFMEpmUkg3MTM1cU1pcmlxMlE4TDhrN0hvWT0=",
@@ -855,7 +862,8 @@
   },
   "경복대학교": {
    "수시2차 합격자 발표 공지(12.15)": "https://efms.kbu.ac.kr/efms/CMS/Board/Board.do?mCode=MN056&mode=view&mgr_seq=40&board_seq=254035",
-   "수시2차 합격자 발표": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=FB18443187"
+   "수시2차 합격자 발표": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=FB18443187",
+   "수시모집 충원합격자 발표 안내": "https://efms.kbu.ac.kr/efms/CMS/Board/Board.do?mCode=MN056&mode=view&mgr_seq=40&board_seq=255850"
   },
   "신구대학교": {
    "합격자 조회(예비순위 조회, 12.15 16:00 발표)": "https://ref.shingu.ac.kr/Announcement/Announcement.asp"

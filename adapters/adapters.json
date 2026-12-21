@@ -267,7 +267,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs03.uwayapply.com/0384K6BK8TAVVVVVVUONEE/login",
+    "url": "https://trs03.uwayapply.com/0385K6BK8TAS000000N9SE/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -277,7 +277,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_recheck_before": "2026-11-15 12:30"
+     "_recheck_before": "2026-12-22 08:08"
     }
    },
    "verdict_rules": [
@@ -13254,7 +13254,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs03.uwayapply.com/038NK6BK58U0000000T41D/login",
+    "url": "https://trs03.uwayapply.com/038PK6BK58TS000000RL5O/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -13265,7 +13265,7 @@
     "const_params": {
      "_except": "의예,약학,간호,글로컬,지역의사",
      "_stage": "final",
-     "_recheck_before": "2026-11-23 10:40",
+     "_recheck_before": "2026-12-22 08:08",
      "_alt": "inje2"
     }
    },
@@ -13466,16 +13466,17 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs01.uwayapply.com/038AK6BK8RP3VVVVVV5UH0/login",
+    "url": "https://trs01.uwayapply.com/038BK6BK8RP00000005T7B/login",
     "method": "POST",
     "action_url": null,
     "fields": {
      "name": "NAMEKOR",
      "exam_no": "APPLYNO",
-     "birth6": "BIRTHDATE6"
+     "birth8": "BIRTHDATE8"
     },
     "const_params": {
-     "_stage": "final"
+     "_stage": "final",
+     "_recheck_before": "2026-12-22 08:08"
     }
    },
    "verdict_rules": [
