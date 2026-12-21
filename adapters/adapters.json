@@ -3270,7 +3270,7 @@
      "_stage": "final",
      "_except": "천안",
      "_alt": "smu_cheonan2",
-     "_recheck_before": "2026-12-04 15:15"
+     "_try": "smu_cheonan"
     }
    },
    "verdict_rules": [
@@ -14289,7 +14289,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_recheck_before": "2026-12-18 07:58"
+     "_try": "smuintro"
     }
    },
    "verdict_rules": [
@@ -14411,8 +14411,7 @@
     "const_params": {
      "_only": "천안",
      "_stage": "final",
-     "_alt_of": "smuintro",
-     "_recheck_before": "2026-12-18 07:58"
+     "_alt_of": "smuintro"
     }
    },
    "verdict_rules": [
