@@ -3753,7 +3753,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SI/27ss_interV_check.asp",
+    "url": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SS00/27ss_pass_Check.asp",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -3764,12 +3764,9 @@
      "_browser": "1",
      "_b_fill": "[name=\"p_ExNo\"]=exam_no,[name=\"p_birth\"]=birth6",
      "_b_click": "a:has-text('조회')",
-     "_b_done": "면접|대상|없습니다|아닙니다|합격|확인",
-     "_b_wait_ms": "15000",
-     "_only": "학교생활우수자,글로벌인재",
-     "_except": "의예",
-     "_stage": "1",
-     "_alt": "yonsei2b"
+     "_b_done": "불합격|합격(?!자|확인서)|예비|없습니다|아닙니다|기간이",
+     "_b_wait_ms": "20000",
+     "_stage": "final"
     }
    },
    "verdict_rules": [
@@ -3797,6 +3794,13 @@
     {
      "match": "regex",
      "text": null,
+     "pattern": "(?:예비|충원)\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
      "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도",
      "result": "fail",
      "capture": false
@@ -3819,6 +3823,13 @@
      "match": "contains",
      "text": "축하",
      "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*(?:하였|하셨)습니다|(?:최초\\s*)?합격을\\s*축하|합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*)?합격(?!자)",
      "result": "pass",
      "capture": false
     }
@@ -14179,89 +14190,6 @@
      "text": "발표기간이 아닙니다",
      "pattern": null,
      "result": "not_open",
-     "capture": false
-    }
-   ]
-  },
-  "yonsei2b": {
-   "univ_id": "yonsei2b",
-   "name": "연세대학교(미래)",
-   "aliases": [
-    "연세대학교 미래캠퍼스",
-    "연세대 미래캠퍼스",
-    "연세대학교(미래)"
-   ],
-   "engine": "http",
-   "encoding": "utf-8",
-   "request": {
-    "url": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SI_Med/27ss_interV_check.asp",
-    "method": "POST",
-    "action_url": null,
-    "fields": {
-     "exam_no": "p_ExNo",
-     "birth6": "p_birth"
-    },
-    "const_params": {
-     "_browser": "1",
-     "_b_fill": "[name=\"p_ExNo\"]=exam_no,[name=\"p_birth\"]=birth6",
-     "_b_click": "a:has-text('조회')",
-     "_b_done": "면접|대상|없습니다|아닙니다|합격|확인",
-     "_b_wait_ms": "15000",
-     "_only": "의예",
-     "_stage": "1",
-     "_except": "논술,지역,강원,기회,농어촌,특기",
-     "_alt_of": "yonsei2",
-     "_recheck_before": "2026-11-25 07:55"
-    }
-   },
-   "verdict_rules": [
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "(조회된|검색된)\\s*(자료|내용|정보)가?\\s*없|정확(히|하게)\\s*입력",
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표 기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "발표기간이 아닙니다",
-     "pattern": null,
-     "result": "not_open",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도",
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "불합격",
-     "pattern": null,
-     "result": "fail",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "면접\\s*대상(?:자)?\\s*(?:입니다|이십니다|로\\s*선정|으로\\s*선정|에\\s*해당)",
-     "result": "pass",
-     "capture": false
-    },
-    {
-     "match": "contains",
-     "text": "축하",
-     "pattern": null,
-     "result": "pass",
      "capture": false
     }
    ]
