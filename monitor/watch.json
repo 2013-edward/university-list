@@ -701,7 +701,9 @@
    "합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=A2C1C40ECB",
    "최초합격자 발표 안내(12.18)": "https://ipsi.kongju.ac.kr/kor/article/ATCLc741e0a3f/17157"
   },
-  "을지대학교": {},
+  "을지대학교": {
+   "수시 최초합격자 발표(12.18~12.31)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0B4141167C464162A680244709D4857E"
+  },
   "이화여자대학교": {
    "수시 최종합격자 발표(수능최저 미적용, 12.3) 공지": "https://admission.ewha.ac.kr/admission/html/main/main.asp",
    "수시모집 최종합격자 발표 공지": "https://admission.ewha.ac.kr/admission/html/rolling/noticeView.asp?BOARD_IDX=15508"
