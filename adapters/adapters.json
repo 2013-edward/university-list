@@ -6053,9 +6053,9 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://r4-pass.mncapro.com/du/pass/pass.php?CODE=THBUejFicDBjK2V3cm1wTjhxNmhvVWFtcHZYcWlqTTRqREhXc2crNzQ2bz0=",
+    "url": "https://r4-pass03.mncapro.com/du_v8/pass/pass.php?CODE=THBUejFicDBjK2V3cm1wTjhxNmhvVWFtcHZYcWlqTTRqREhXc2crNzQ2bz0=",
     "method": "POST",
-    "action_url": "https://r4-pass.mncapro.com/du/pass/result.php",
+    "action_url": "https://r4-pass03.mncapro.com/du_v8/pass/result.php",
     "fields": {
      "name": "USER_NM1",
      "exam_no": "EXAM_NO_T",
@@ -6069,7 +6069,7 @@
      "chasu": "0",
      "_pre_posts": "student_list.php,resultConfig.php",
      "_stage": "final",
-     "_recheck_before": "2026-12-16 08:14"
+     "_recheck_before": "2026-12-23 08:43"
     }
    },
    "verdict_rules": [
@@ -7354,9 +7354,9 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://r4-pass02.mncapro.com/gtec/pass/pass.php?CODE=YWZPRFZWNFcvOXZMNmJiMEgyeG9MNFdhV2tzNXZZYU9uRyt5WFpRd0YxTT0=",
+    "url": "https://r4-pass04.mncapro.com/gtec_v8/pass/pass.php?CODE=YWZPRFZWNFcvOXZMNmJiMEgyeG9MNFdhV2tzNXZZYU9uRyt5WFpRd0YxTT0=",
     "method": "POST",
-    "action_url": "https://r4-pass02.mncapro.com/gtec/pass/result.php",
+    "action_url": "https://r4-pass04.mncapro.com/gtec_v8/pass/result.php",
     "fields": {
      "name": "USER_NM1",
      "exam_no": "EXAM_NO_T",
@@ -7369,10 +7369,11 @@
      "service_cd": "susiDoc",
      "service_gb": "2",
      "chasu": "0",
-     "PRE_REC_CD": "N",
+     "PRE_REC_CD": "R",
+     "pagenumber": "1",
      "_pre_posts": "student_list.php,resultConfig.php",
      "_stage": "final",
-     "_recheck_before": "2026-12-16 08:14"
+     "_recheck_before": "2026-12-23 08:43"
     }
    },
    "verdict_rules": [
