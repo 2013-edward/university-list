@@ -15330,6 +15330,20 @@
     {
      "match": "regex",
      "text": null,
+     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하(?:였|셨)|최초\\s*합격(?!자)|합격\\s*여부\\s*[:：]?\\s*합격(?!자)|(?:추가|충원)\\s*합격(?!자|\\s*(?:자|발표|조회|일정))|합격\\s*여부\\s*[:：]?\\s*(?:추가|충원)\\s*합격",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "(?:충원\\s*)?(?:예비|후보)\\s*(?:번호|순위|순번)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
      "pattern": "기간설정\\s*데이터",
      "result": "no_match",
      "capture": false
@@ -15358,22 +15372,8 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "(?:충원\\s*)?(?:예비|후보)\\s*(?:번호|순위|순번)?\\s*[:：]?\\s*(\\d+)",
-     "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
      "pattern": "불합격|아쉽게도|합격자\\s*명단에\\s*없",
      "result": "no_match",
-     "capture": false
-    },
-    {
-     "match": "regex",
-     "text": null,
-     "pattern": "합격을\\s*(?:진심으로\\s*)?축하|합격하(?:였|셨)|최초\\s*합격(?!자)|합격\\s*여부\\s*[:：]?\\s*합격|(?:추가|충원)\\s*합격(?!자|\\s*(?:자|발표|조회|일정))|합격\\s*여부\\s*[:：]?\\s*(?:추가|충원)\\s*합격",
-     "result": "pass",
      "capture": false
     }
    ]
