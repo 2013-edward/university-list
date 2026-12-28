@@ -1316,7 +1316,7 @@
    "engine": "http",
    "encoding": "euc-kr",
    "request": {
-    "url": "https://trs02.uwayapply.com/049GL2RPOHKV2FVVVV1HU1/login",
+    "url": "https://trs02.uwayapply.com/049GIBK7D7GV2FVVVV1HU1/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -1327,7 +1327,7 @@
     "const_params": {
      "_stage": "final",
      "_except": "실기,특기자,재외",
-     "_try": "hufs_cw3"
+     "_try": "hufs_cw4"
     }
    },
    "verdict_rules": [
@@ -3639,7 +3639,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs01.uwayapply.com/049SN30DR76EF3VVVUOOO3/login",
+    "url": "https://trs01.uwayapply.com/049SK42HD0SEF3VVVUOOO3/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -3650,7 +3650,7 @@
     "const_params": {
      "_stage": "final",
      "_recheck_before": "2026-12-21 08:30",
-     "_try": "yongin_cw2"
+     "_try": "yongin_cw3"
     }
    },
    "verdict_rules": [
@@ -3765,7 +3765,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SS00/27ss_pass_Check.asp",
+    "url": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SS03XSD/27ss_pass_Check.asp",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -3778,7 +3778,8 @@
      "_b_click": "a:has-text('조회')",
      "_b_done": "불합격|합격(?!자|확인서)|예비|없습니다|아닙니다|기간이",
      "_b_wait_ms": "20000",
-     "_stage": "final"
+     "_stage": "final",
+     "_try": "yonsei2_first"
     }
    },
    "verdict_rules": [
@@ -3793,35 +3794,35 @@
      "match": "contains",
      "text": "발표 기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "발표기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "(?:예비|충원)\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
+     "result": "no_match",
      "capture": true
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도",
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "불합격",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -4239,7 +4240,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A31D2EEC5DB648079EFF87CF36F94959",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=95CC64332FB247BAA90A0F17109AEB31",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -4249,7 +4250,8 @@
     },
     "const_params": {
      "_stage": "final",
-     "_recheck_before": "2026-12-21 08:30"
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "suwon_first"
     }
    },
    "verdict_rules": [
@@ -4264,14 +4266,14 @@
      "match": "regex",
      "text": null,
      "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
+     "result": "no_match",
      "capture": true
     },
     {
      "match": "contains",
      "text": "불합격",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -4306,14 +4308,14 @@
      "match": "contains",
      "text": "발표 기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "발표기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     }
    ]
@@ -5082,9 +5084,9 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_first.jsp",
+    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_choo.jsp",
     "method": "POST",
-    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_first2.jsp",
+    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_choo2.jsp",
     "fields": {
      "exam_no": "p_jubsu",
      "birth6": "p_birth"
@@ -5092,7 +5094,8 @@
     "const_params": {
      "_stage": "final",
      "_alt": "hongik2,hongik3",
-     "_except": "공연예술,체육우수자"
+     "_except": "공연예술,체육우수자",
+     "_try": "hongik_first"
     }
    },
    "verdict_rules": [
@@ -5107,35 +5110,35 @@
      "match": "contains",
      "text": "발표 기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "발표기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "예비\\s*(?:합격|번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
+     "result": "no_match",
      "capture": true
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도|(?:합격자|대상자)\\s*명단에\\s*없",
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "불합격",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -5622,9 +5625,9 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_pa.jsp",
+    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_choo.jsp",
     "method": "POST",
-    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_pa2.jsp",
+    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_choo2.jsp",
     "fields": {
      "exam_no": "p_jubsu",
      "birth6": "p_birth"
@@ -5632,7 +5635,8 @@
     "const_params": {
      "_only": "공연예술",
      "_alt_of": "hongik",
-     "_stage": "final"
+     "_stage": "final",
+     "_try": "hongik2_first"
     }
    },
    "verdict_rules": [
@@ -5647,35 +5651,35 @@
      "match": "contains",
      "text": "발표 기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "발표기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "예비\\s*(?:합격|번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
+     "result": "no_match",
      "capture": true
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도|(?:합격자|대상자)\\s*명단에\\s*없",
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "불합격",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -5698,9 +5702,9 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_sports.jsp",
+    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_choo.jsp",
     "method": "POST",
-    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_sports2.jsp",
+    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_choo2.jsp",
     "fields": {
      "exam_no": "p_jubsu",
      "birth6": "p_birth"
@@ -5708,7 +5712,8 @@
     "const_params": {
      "_only": "체육우수자",
      "_alt_of": "hongik",
-     "_stage": "final"
+     "_stage": "final",
+     "_try": "hongik3_first"
     }
    },
    "verdict_rules": [
@@ -5723,35 +5728,35 @@
      "match": "contains",
      "text": "발표 기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "발표기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "예비\\s*(?:합격|번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
+     "result": "no_match",
      "capture": true
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도|(?:합격자|대상자)\\s*명단에\\s*없",
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "불합격",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -7136,7 +7141,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs02.uwayapply.com/049GL2RPOHKF87VVVV1HU1/login",
+    "url": "https://trs02.uwayapply.com/049GIBK7D7GF87VVVV1HU1/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -7146,7 +7151,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_try": "hansei_first"
+     "_try": "hansei_cw2"
     }
    },
    "verdict_rules": [
@@ -8211,7 +8216,8 @@
      "birth6": "SSN1"
     },
     "const_params": {
-     "_stage": "final"
+     "_stage": "final",
+     "_alt": "kaywon2"
     }
    },
    "verdict_rules": [
@@ -8598,7 +8604,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E3CFF546CBEE4E4B85084D777612511D",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=13696DDE816C4F448EFA4FD2F1D70D12",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -8609,7 +8615,7 @@
     "const_params": {
      "_stage": "final",
      "_recheck_before": "2026-12-21 08:30",
-     "_try": "daegu_cw2"
+     "_try": "daegu_cw3"
     }
    },
    "verdict_rules": [
@@ -9227,7 +9233,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5EDE45C0A0194352836E42FB967D842F",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B436C2E8E2DA451A88761DD672411B3F",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -9239,7 +9245,7 @@
      "_stage": "final",
      "_alt": "seoil2",
      "_recheck_before": "2026-12-18 07:58",
-     "_try": "seoil_first"
+     "_try": "seoil_cw2"
     }
    },
    "verdict_rules": [
@@ -12043,7 +12049,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs03.uwayapply.com/048MM1F59SCQS3VVVUT5B2/login",
+    "url": "https://trs03.uwayapply.com/049MM1L242ADE1VVVUT5B2/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -12054,7 +12060,7 @@
     "const_params": {
      "_stage": "final",
      "_recheck_before": "2026-12-21 08:30",
-     "_try": "dnue_first"
+     "_try": "dnue_cw2"
     }
    },
    "verdict_rules": [
@@ -12482,7 +12488,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=AE816EF0EB2C4725A4D6C25834D6F4CC",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9D2E6715E0424E7BA2544B24CB734AE6",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -12494,7 +12500,7 @@
      "_except": "평생학습,재직자",
      "_stage": "final",
      "_alt": "chosun3",
-     "_try": "chosun_cw2"
+     "_try": "chosun_cw3"
     }
    },
    "verdict_rules": [
@@ -12927,7 +12933,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://snuipsi.snu.ac.kr/world/admission/announce/login.action?examBussFg=U020100019&examYy=2027&locale=",
+    "url": "https://snuipsi.snu.ac.kr/world/admission/announce/login.action?examBussFg=U020100025&examYy=2027&locale=",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -12941,7 +12947,8 @@
      "_b_click": "a.search",
      "_b_done": "불합격|합격(?!자\\s*발표|자\\s*조회)|일치|없습니다|확인하여|기간이",
      "_b_wait_ms": "20000",
-     "_stage": "final"
+     "_stage": "final",
+     "_try": "snu_first"
     }
    },
    "verdict_rules": [
@@ -12956,14 +12963,14 @@
      "match": "regex",
      "text": null,
      "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "regex",
      "text": null,
      "pattern": "1\\s*단계\\s*(?:전형\\s*)?불합격|합격자\\s*명단에\\s*없|불합격",
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -12984,7 +12991,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=FC3C337289BE4A0BADBF74E80B0D738D",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0FF573FF776B401AA40A8FFC677FD00C",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -12994,7 +13001,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_try": "mju_cw2"
+     "_try": "mju_cw3"
     }
    },
    "verdict_rules": [
@@ -13075,7 +13082,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A75288917AE6464BA368F1474E86E033",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B876875687CA473B903B8146E19F1D57",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -13087,7 +13094,7 @@
      "_except": "논술,실기",
      "_stage": "final",
      "_alt": "dankook2,dankook3",
-     "_try": "dankook_cw2,dankook_c"
+     "_try": "dankook_cw3,dankook_c"
     }
    },
    "verdict_rules": [
@@ -13181,7 +13188,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0976424C1CCC492483E26CD64BFEAEDC",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B40269C30C4E4756BBC45725A90D77AE",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -13193,7 +13200,7 @@
      "_except": "실기,체육",
      "_stage": "final",
      "_alt": "dankook_c2",
-     "_try": "dankook_c_cw2,dankook"
+     "_try": "dankook_c_cw3,dankook"
     }
    },
    "verdict_rules": [
@@ -13410,7 +13417,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=DE26C2BEE1994890A716B2585114F52C",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=1F3FD835D1AE4936A547F2773767DA87",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -13709,7 +13716,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A3F5FFEB038B44F6A0CEEC781EB14EA4",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=1DEDB6DCAF414BF184AD11C004C19262",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -13719,7 +13726,7 @@
     "const_params": {
      "_stage": "final",
      "_recheck_before": "2026-12-21 08:30",
-     "_try": "sookmyung_cw2"
+     "_try": "sookmyung_cw3"
     }
    },
    "verdict_rules": [
@@ -14775,7 +14782,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=193D9EE7636748E39D10B77A78993B83",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=1B4BF4A1803445F5AFCD547470E4532D",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -14786,7 +14793,7 @@
     "const_params": {
      "_stage": "final",
      "_recheck_before": "2026-12-21 08:30",
-     "_try": "swu_first"
+     "_try": "swu_cw2"
     }
    },
    "verdict_rules": [
@@ -14862,7 +14869,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A75288917AE6464BA368F1474E86E033",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B876875687CA473B903B8146E19F1D57",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -14874,7 +14881,7 @@
      "_only": "실기",
      "_stage": "final",
      "_alt_of": "dankook",
-     "_try": "dankook2_cw2"
+     "_try": "dankook2_cw3"
     }
    },
    "verdict_rules": [
@@ -14950,7 +14957,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0976424C1CCC492483E26CD64BFEAEDC",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B40269C30C4E4756BBC45725A90D77AE",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -14962,7 +14969,7 @@
      "_only": "실기,체육",
      "_stage": "final",
      "_alt_of": "dankook_c",
-     "_try": "dankook_c2_cw2"
+     "_try": "dankook_c2_cw3"
     }
    },
    "verdict_rules": [
@@ -15307,7 +15314,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=357&langGb=1&acsTkGb=",
+    "url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=358&langGb=1&acsTkGb=",
     "method": "POST",
     "action_url": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do",
     "fields": {
@@ -15869,7 +15876,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=6059E70F52954BDEA774DAD921C53D70",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=EC4C24612E2B4C2CAEF48F59218FF7F2",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -15880,7 +15887,7 @@
     "const_params": {
      "_stage": "final",
      "_recheck_before": "2026-12-21 08:30",
-     "_try": "hannam_first"
+     "_try": "hannam_cw2"
     }
    },
    "verdict_rules": [
@@ -15963,7 +15970,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C0D71D797931458F9370885B2CE726CB",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B9B22477C1754C2A9CFAF3409C5040B4",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -15973,7 +15980,8 @@
     },
     "const_params": {
      "_stage": "final",
-     "_recheck_before": "2026-12-21 08:30"
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "dongguk_wise_first"
     }
    },
    "verdict_rules": [
@@ -15988,14 +15996,14 @@
      "match": "regex",
      "text": null,
      "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
-     "result": "waitlist",
+     "result": "no_match",
      "capture": true
     },
     {
      "match": "contains",
      "text": "불합격",
      "pattern": null,
-     "result": "fail",
+     "result": "no_match",
      "capture": false
     },
     {
@@ -16030,14 +16038,14 @@
      "match": "contains",
      "text": "발표 기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     },
     {
      "match": "contains",
      "text": "발표기간이 아닙니다",
      "pattern": null,
-     "result": "not_open",
+     "result": "no_match",
      "capture": false
     }
    ]
@@ -16643,7 +16651,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5D4ED294E9AA4042894F59EECC3DFD34",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=221326EE45654BEEB75F2BE1ED86E8DC",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -16653,7 +16661,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_try": "bufs_cw2"
+     "_try": "bufs_cw3"
     }
    },
    "verdict_rules": [
@@ -17738,7 +17746,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E244CFDCF98747F7BC11F5E23AB168E6",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=7A4CEBC3F0AA4A289336752FB7814E83",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -17750,7 +17758,7 @@
      "_stage": "final",
      "_alt_of": "seoil",
      "_recheck_before": "2026-12-18 07:58",
-     "_try": "seoil2_first"
+     "_try": "seoil2_cw2"
     }
    },
    "verdict_rules": [
@@ -18204,7 +18212,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs01.uwayapply.com/048IIVV5G24GEBVVVV032C/login",
+    "url": "https://trs01.uwayapply.com/049IKM18UDA875VVVV032C/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -18214,7 +18222,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_try": "kangwon_first,kangwon_gw,kangwon_sc"
+     "_try": "kangwon_cw2,kangwon_gw,kangwon_sc"
     }
    },
    "verdict_rules": [
@@ -18340,7 +18348,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs01.uwayapply.com/048GJUODRISGEFVVVV1HU1/login",
+    "url": "https://trs01.uwayapply.com/049GNV7IR3S877VVVV1HU1/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -18350,7 +18358,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_try": "kangwon_gw_first,kangwon,kangwon_sc"
+     "_try": "kangwon_gw_cw2,kangwon,kangwon_sc"
     }
    },
    "verdict_rules": [
@@ -18471,7 +18479,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://trs01.uwayapply.com/048HJFBPLQGGEC00001GKC/login",
+    "url": "https://trs01.uwayapply.com/049HNKV5CJK87600001GKC/login",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -18481,7 +18489,7 @@
     },
     "const_params": {
      "_stage": "final",
-     "_try": "kangwon_sc_first,kangwon,kangwon_gw"
+     "_try": "kangwon_sc_cw2,kangwon,kangwon_gw"
     }
    },
    "verdict_rules": [
@@ -19086,7 +19094,7 @@
    "engine": "http",
    "encoding": "utf-8",
    "request": {
-    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A75288917AE6464BA368F1474E86E033",
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B876875687CA473B903B8146E19F1D57",
     "method": "POST",
     "action_url": null,
     "fields": {
@@ -19098,7 +19106,7 @@
      "_only": "논술",
      "_stage": "final",
      "_alt_of": "dankook",
-     "_try": "dankook3_cw2"
+     "_try": "dankook3_cw3"
     }
    },
    "verdict_rules": [
@@ -29236,6 +29244,2759 @@
      "text": "발표기간이 아닙니다",
      "pattern": null,
      "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "dankook_cw3": {
+   "univ_id": "dankook_cw3",
+   "name": "단국대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A75288917AE6464BA368F1474E86E033",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_except": "논술,실기",
+     "_stage": "final",
+     "_try": "dankook_cw2,dankook_c",
+     "_alt_of": "dankook"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "면접\\s*대상(자)?\\s*(이|가)\\s*아닙",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "면접\\s*대상",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "dankook2_cw3": {
+   "univ_id": "dankook2_cw3",
+   "name": "단국대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A75288917AE6464BA368F1474E86E033",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "실기",
+     "_stage": "final",
+     "_alt_of": "dankook2",
+     "_try": "dankook2_cw2"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "dankook3_cw3": {
+   "univ_id": "dankook3_cw3",
+   "name": "단국대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A75288917AE6464BA368F1474E86E033",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "논술",
+     "_stage": "final",
+     "_alt_of": "dankook3",
+     "_try": "dankook3_cw2"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "dankook_c_cw3": {
+   "univ_id": "dankook_c_cw3",
+   "name": "단국대학교(천안)",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0976424C1CCC492483E26CD64BFEAEDC",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_except": "실기,체육",
+     "_stage": "final",
+     "_try": "dankook_c_cw2,dankook",
+     "_alt_of": "dankook_c"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "면접\\s*대상(자)?\\s*(이|가)\\s*아닙",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "면접\\s*대상",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "dankook_c2_cw3": {
+   "univ_id": "dankook_c2_cw3",
+   "name": "단국대학교(천안)",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0976424C1CCC492483E26CD64BFEAEDC",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_only": "실기,체육",
+     "_stage": "final",
+     "_alt_of": "dankook_c2",
+     "_try": "dankook_c2_cw2"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "dnue_cw2": {
+   "univ_id": "dnue_cw2",
+   "name": "대구교육대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs03.uwayapply.com/048MM1F59SCQS3VVVUT5B2/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "dnue_first",
+     "_alt_of": "dnue"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "mju_cw3": {
+   "univ_id": "mju_cw3",
+   "name": "명지대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=FC3C337289BE4A0BADBF74E80B0D738D",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_try": "mju_cw2",
+     "_alt_of": "mju"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "snu_first": {
+   "univ_id": "snu_first",
+   "name": "서울대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://snuipsi.snu.ac.kr/world/admission/announce/login.action?examBussFg=U020100019&examYy=2027&locale=",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "userNm",
+     "birth6": "birthDt",
+     "exam_no": "examRecvNo"
+    },
+    "const_params": {
+     "_browser": "1",
+     "_b_fill": "[name=userNm]=name,[name=birthDt]=birth6,[name=examRecvNo]=exam_no",
+     "_b_click": "a.search",
+     "_b_done": "불합격|합격(?!자\\s*발표|자\\s*조회)|일치|없습니다|확인하여|기간이",
+     "_b_wait_ms": "20000",
+     "_stage": "final",
+     "_alt_of": "snu"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:정보|자료|지원자)가?\\s*없|정보가\\s*일치하지|조회된\\s*(?:정보|자료|데이터)가\\s*없|확인하여\\s*주십시오|존재하지\\s*않",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "발표\\s*기간이\\s*아|조회\\s*기간이\\s*아",
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "1\\s*단계\\s*(?:전형\\s*)?불합격|합격자\\s*명단에\\s*없|불합격",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "1\\s*단계\\s*(?:전형\\s*)?합격(?!자)|합격하였|합격하셨|합격을\\s*(?:진심으로\\s*)?축하|최종\\s*합격(?!자)|합격\\s*여부\\s*[:：]?\\s*합격(?!자)",
+     "result": "pass",
+     "capture": false
+    }
+   ]
+  },
+  "seoil_cw2": {
+   "univ_id": "seoil_cw2",
+   "name": "서일대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5EDE45C0A0194352836E42FB967D842F",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-18 07:58",
+     "_try": "seoil_first",
+     "_alt_of": "seoil"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "seoil2_cw2": {
+   "univ_id": "seoil2_cw2",
+   "name": "서일대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E244CFDCF98747F7BC11F5E23AB168E6",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_alt_of": "seoil2",
+     "_recheck_before": "2026-12-18 07:58",
+     "_try": "seoil2_first"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "sookmyung_cw3": {
+   "univ_id": "sookmyung_cw3",
+   "name": "숙명여자대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A3F5FFEB038B44F6A0CEEC781EB14EA4",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "sookmyung_cw2",
+     "_alt_of": "sookmyung"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "yongin_cw3": {
+   "univ_id": "yongin_cw3",
+   "name": "용인대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs01.uwayapply.com/049SN30DR76EF3VVVUOOO3/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "yongin_cw2",
+     "_alt_of": "yongin"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "chosun_cw3": {
+   "univ_id": "chosun_cw3",
+   "name": "조선대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=AE816EF0EB2C4725A4D6C25834D6F4CC",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_except": "평생학습,재직자",
+     "_stage": "final",
+     "_try": "chosun_cw2",
+     "_alt_of": "chosun"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "hufs_cw4": {
+   "univ_id": "hufs_cw4",
+   "name": "한국외국어대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "euc-kr",
+   "request": {
+    "url": "https://trs02.uwayapply.com/049GL2RPOHKV2FVVVV1HU1/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_except": "실기,특기자,재외",
+     "_try": "hufs_cw3",
+     "_alt_of": "hufs"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자가\\s*아닙|대상이\\s*아닙|명단에\\s*없",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "1\\s*단계\\s*(?:전형\\s*)?합격(?!자)|면접\\s*(?:고사\\s*)?대상자(?:입니다|로)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "suwon_first": {
+   "univ_id": "suwon_first",
+   "name": "수원대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A31D2EEC5DB648079EFF87CF36F94959",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_alt_of": "suwon"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "hongik_first": {
+   "univ_id": "hongik_first",
+   "name": "홍익대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_first.jsp",
+    "method": "POST",
+    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_first2.jsp",
+    "fields": {
+     "exam_no": "p_jubsu",
+     "birth6": "p_birth"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_except": "공연예술,체육우수자",
+     "_alt_of": "hongik"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:자료|정보|내역)가?\\s*없|조회(?:된|할)\\s*(?:자료|정보|내역|결과)가?\\s*없|존재하지\\s*않|정확(?:히|하게)\\s*입력",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:합격|번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도|(?:합격자|대상자)\\s*명단에\\s*없",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자\\s*(?:입니다|이십니다|로\\s*선정|로\\s*선발)|축하|합격하셨습니다|합격하였습니다|합격\\s*입니다",
+     "result": "pass",
+     "capture": false
+    }
+   ]
+  },
+  "hongik2_first": {
+   "univ_id": "hongik2_first",
+   "name": "홍익대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_pa.jsp",
+    "method": "POST",
+    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_pa2.jsp",
+    "fields": {
+     "exam_no": "p_jubsu",
+     "birth6": "p_birth"
+    },
+    "const_params": {
+     "_only": "공연예술",
+     "_alt_of": "hongik2",
+     "_stage": "final"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:자료|정보|내역)가?\\s*없|조회(?:된|할)\\s*(?:자료|정보|내역|결과)가?\\s*없|존재하지\\s*않|정확(?:히|하게)\\s*입력",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:합격|번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도|(?:합격자|대상자)\\s*명단에\\s*없",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자\\s*(?:입니다|이십니다|로\\s*선정|로\\s*선발)|축하|합격하셨습니다|합격하였습니다|합격\\s*입니다",
+     "result": "pass",
+     "capture": false
+    }
+   ]
+  },
+  "hongik3_first": {
+   "univ_id": "hongik3_first",
+   "name": "홍익대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://ibsiweb.hongik.ac.kr/ss_pass_sports.jsp",
+    "method": "POST",
+    "action_url": "https://ibsiweb.hongik.ac.kr/ss_pass_sports2.jsp",
+    "fields": {
+     "exam_no": "p_jubsu",
+     "birth6": "p_birth"
+    },
+    "const_params": {
+     "_only": "체육우수자",
+     "_alt_of": "hongik3",
+     "_stage": "final"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "일치하는\\s*(?:자료|정보|내역)가?\\s*없|조회(?:된|할)\\s*(?:자료|정보|내역|결과)가?\\s*없|존재하지\\s*않|정확(?:히|하게)\\s*입력",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:합격|번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도|(?:합격자|대상자)\\s*명단에\\s*없",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자\\s*(?:입니다|이십니다|로\\s*선정|로\\s*선발)|축하|합격하셨습니다|합격하였습니다|합격\\s*입니다",
+     "result": "pass",
+     "capture": false
+    }
+   ]
+  },
+  "yonsei2_first": {
+   "univ_id": "yonsei2_first",
+   "name": "연세대학교(미래)",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SS00/27ss_pass_Check.asp",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "exam_no": "p_ExNo",
+     "birth6": "p_birth"
+    },
+    "const_params": {
+     "_browser": "1",
+     "_b_fill": "[name=\"p_ExNo\"]=exam_no,[name=\"p_birth\"]=birth6",
+     "_b_click": "a:has-text('조회')",
+     "_b_done": "불합격|합격(?!자|확인서)|예비|없습니다|아닙니다|기간이",
+     "_b_wait_ms": "20000",
+     "_stage": "final",
+     "_alt_of": "yonsei2"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "(조회된|검색된)\\s*(자료|내용|정보)가?\\s*없|정확(히|하게)\\s*입력",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "(?:예비|충원)\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "대상자?가\\s*아닙|선발되지|아쉽게도",
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "면접\\s*대상(?:자)?\\s*(?:입니다|이십니다|로\\s*선정|으로\\s*선정|에\\s*해당)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*(?:하였|하셨)습니다|(?:최초\\s*)?합격을\\s*축하|합격\\s*여부\\s*[:：]?\\s*(?:최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    }
+   ]
+  },
+  "swu_cw2": {
+   "univ_id": "swu_cw2",
+   "name": "서울여자대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=193D9EE7636748E39D10B77A78993B83",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "swu_first",
+     "_alt_of": "swu"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "hannam_cw2": {
+   "univ_id": "hannam_cw2",
+   "name": "한남대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=6059E70F52954BDEA774DAD921C53D70",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "hannam_first",
+     "_alt_of": "hannam"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "dongguk_wise_first": {
+   "univ_id": "dongguk_wise_first",
+   "name": "동국대학교(경주)",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C0D71D797931458F9370885B2CE726CB",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_alt_of": "dongguk_wise"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    }
+   ]
+  },
+  "hansei_cw2": {
+   "univ_id": "hansei_cw2",
+   "name": "한세대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs02.uwayapply.com/049GL2RPOHKF87VVVV1HU1/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_try": "hansei_first",
+     "_alt_of": "hansei"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "kangwon_cw2": {
+   "univ_id": "kangwon_cw2",
+   "name": "강원대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs01.uwayapply.com/048IIVV5G24GEBVVVV032C/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_try": "kangwon_first,kangwon_gw,kangwon_sc",
+     "_alt_of": "kangwon"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "kangwon_gw_cw2": {
+   "univ_id": "kangwon_gw_cw2",
+   "name": "강원대학교(강릉·원주)",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs01.uwayapply.com/048GJUODRISGEFVVVV1HU1/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_try": "kangwon_gw_first,kangwon,kangwon_sc",
+     "_alt_of": "kangwon_gw"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "kangwon_sc_cw2": {
+   "univ_id": "kangwon_sc_cw2",
+   "name": "강원대학교(삼척)",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://trs01.uwayapply.com/048HJFBPLQGGEC00001GKC/login",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "NAMEKOR",
+     "exam_no": "APPLYNO",
+     "birth6": "BIRTHDATE6"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_try": "kangwon_sc_first,kangwon,kangwon_gw",
+     "_alt_of": "kangwon_sc"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "조회된 데이터가 없습니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*불합격",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*(?:예비|후보)\\s*(?:순위|번호)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격상태\\s*구분\\s*[:：]?\\s*합격|합격을\\s*진심으로\\s*축하",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*여부\\s*(?:1단계\\s*|최초\\s*)?합격(?!자)",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "합격\\s*하였습니다",
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "bufs_cw3": {
+   "univ_id": "bufs_cw3",
+   "name": "부산외국어대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5D4ED294E9AA4042894F59EECC3DFD34",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_try": "bufs_cw2",
+     "_alt_of": "bufs"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "daegu_cw3": {
+   "univ_id": "daegu_cw3",
+   "name": "대구대학교",
+   "aliases": [],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E3CFF546CBEE4E4B85084D777612511D",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-21 08:30",
+     "_try": "daegu_cw2",
+     "_alt_of": "daegu"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    }
+   ]
+  },
+  "kaywon2": {
+   "univ_id": "kaywon2",
+   "name": "계원예술대학교",
+   "aliases": [
+    "계원예대"
+   ],
+   "engine": "http",
+   "encoding": "utf-8",
+   "request": {
+    "url": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=534BCFBA02",
+    "method": "POST",
+    "action_url": null,
+    "fields": {
+     "name": "StuName",
+     "exam_no": "ExamNo",
+     "birth6": "SSN1"
+    },
+    "const_params": {
+     "_stage": "final",
+     "_recheck_before": "2026-12-29 08:24",
+     "_alt_of": "kaywon"
+    }
+   },
+   "verdict_rules": [
+    {
+     "match": "contains",
+     "text": "발표 대상자가 아닙니다",
+     "pattern": null,
+     "result": "no_match",
+     "capture": false
+    },
+    {
+     "match": "regex",
+     "text": null,
+     "pattern": "예비\\s*(?:번호|순위)?\\s*[:：]?\\s*(\\d+)",
+     "result": "waitlist",
+     "capture": true
+    },
+    {
+     "match": "contains",
+     "text": "불합격",
+     "pattern": null,
+     "result": "fail",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격을 축하",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하셨습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격하였습니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "합격입니다",
+     "pattern": null,
+     "result": "pass",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표 기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
+     "capture": false
+    },
+    {
+     "match": "contains",
+     "text": "발표기간이 아닙니다",
+     "pattern": null,
+     "result": "not_open",
      "capture": false
     }
    ]

@@ -183,7 +183,11 @@
   "중원대학교": "https://ipsi.jwu.ac.kr/",
   "강서대학교": "http://entrance.gangseo.ac.kr/kcui/boardList?menuCode=MC0801",
   "국립순천대학교": "https://www.scnu.ac.kr/SCNU/main.do",
-  "강원대학교": "https://admission.kangwon.ac.kr/"
+  "강원대학교": "https://admission.kangwon.ac.kr/",
+  "강원대학교(강릉·원주)": "https://admission.kangwon.ac.kr/",
+  "강원대학교(삼척)": "https://admission.kangwon.ac.kr/",
+  "을지대학교 성남캠퍼스": "https://admission.eulji.ac.kr/",
+  "을지대학교 의정부캠퍼스": "https://admission.eulji.ac.kr/"
  },
  "seen": {
   "건국대학교": {
@@ -220,7 +224,8 @@
    "수시 최초합격자 발표 공지(11.19)": "https://enter.kyonggi.ac.kr/cms/FR_BBS_CON/BoardView.do?MENU_ID=210&CONTENTS_NO=3&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=4385",
    "재외국민 최초합격자 발표 공지(대상 아님)": "https://enter.kyonggi.ac.kr/cms/FR_BBS_CON/BoardView.do?MENU_ID=210&CONTENTS_NO=3&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=4375",
    "수시 합격자발표(충원일정안내)": "https://enter.kyonggi.ac.kr/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=2&CONFIG_CD=C1403&CONFIG_SEQ=2&SUB_SEQ=10&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=4392",
-   "수시모집 최초합격자 발표": "https://enter.kyonggi.ac.kr/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=2&CONFIG_CD=C1403&CONFIG_SEQ=2&SUB_SEQ=10&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=4385"
+   "수시모집 최초합격자 발표": "https://enter.kyonggi.ac.kr/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=2&CONFIG_CD=C1403&CONFIG_SEQ=2&SUB_SEQ=10&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=4385",
+   "충원합격 현황(3차)": "https://enter.kyonggi.ac.kr/cms/CMN_CON/MainLink.do?GBN=BA&TEMP_CODE=IPSI_A&BASE_SITE_NO=2&CONFIG_CD=C1403&CONFIG_SEQ=2&SUB_SEQ=10&SITE_NO=2&BOARD_SEQ=1&BBS_SEQ=4393"
   },
   "경남대학교": {
    "수시 합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=C6DA0C03BF",
@@ -273,18 +278,21 @@
    "충원합격자 발표 일정": "https://intro2.uway.com/dankook/file/261221.pdf",
    "죽전 수시 충원 2차 합격자 발표": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A75288917AE6464BA368F1474E86E033",
    "천안 수시 충원 2차 합격자 발표": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0976424C1CCC492483E26CD64BFEAEDC",
-   "합격자 발표(캠퍼스별 목록)": "https://ipsisp.dankook.ac.kr/ipsi/2027/balpyo_common_index/pass_lastc_dku.html"
+   "합격자 발표(캠퍼스별 목록)": "https://ipsisp.dankook.ac.kr/ipsi/2027/balpyo_common_index/pass_lastc_dku.html",
+   "충원 3차 합격자 발표(죽전)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B876875687CA473B903B8146E19F1D57"
   },
   "단국대학교(천안)": {
    "[천안] 학생부종합 1단계(의학·약학계열, 문예창작)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=50F4339D4838427981C64D4BE11C9F35",
    "[천안] 실기우수자·체육특기자 최초합격": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=297B3386554F4CB3A777658687F67F34",
    "[천안] 재외국민·외국인(대상 아님)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0D2F98D1FBE44CA3A7656813C88B6438",
    "[천안] 교과·종합 최초합격": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B0F77F4EFCB54FC8A7922ECCF24A1241",
-   "[천안] 충원 1차 합격자 발표": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5E457320B1CC4B599C97446C0F3DADFC"
+   "[천안] 충원 1차 합격자 발표": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5E457320B1CC4B599C97446C0F3DADFC",
+   "충원 3차 합격자 발표(천안)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B40269C30C4E4756BBC45725A90D77AE"
   },
   "대구교육대학교": {
    "합격자 조회": "https://trs03.uwayapply.com/052LJOBV2571LO8000UIT2/login",
-   "새창열림": "https://trs03.uwayapply.com/052MJOBV2571LO7VVUT5B2/login"
+   "새창열림": "https://trs03.uwayapply.com/052MJOBV2571LO7VVUT5B2/login",
+   "4차 충원합격자 발표": "https://trs03.uwayapply.com/049MM1L242ADE1VVVUT5B2/login"
   },
   "대구대학교": {
    "수시모집 최초합격자 발표": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=E45FACF17F",
@@ -296,7 +304,8 @@
    "최초합격 조회(수시 전 전형(간호 포함))": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=9774FA24EF",
    "충원 합격자 조회(공지 바로가기)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B0861F3324C044988A6838AA8B52DF1F",
    "최초·충원 합격자 발표 및 온라인 문서등록 안내": "https://ipsi.daegu.ac.kr/kor/article/ATCL21/23566",
-   "충원 합격자 조회(12.27 19:15~)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E3CFF546CBEE4E4B85084D777612511D"
+   "충원 합격자 조회(12.27 19:15~)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E3CFF546CBEE4E4B85084D777612511D",
+   "충원 합격자 조회(공지 23566)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=13696DDE816C4F448EFA4FD2F1D70D12"
   },
   "덕성여자대학교": {
    "학생부종합(덕성인재Ⅱ, 장애인 등) 1단계": "https://enter.duksung.ac.kr/notice/view.php?bn=7786",
@@ -305,7 +314,8 @@
    "덕성인재II·장애인 1단계 발표 공지": "https://enter.duksung.ac.kr/notice/view.php?bn=7786",
    "수시 최초합격자 발표 공지(12.18 17시)": "https://enter.duksung.ac.kr/notice/view.php?bn=8090",
    "수시 최초합격자 조회": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=DE346ECFA0",
-   "충원 2차 합격자 발표": "https://enter.duksung.ac.kr/notice/view.php?bn=8258&m_type=&nPage=1&f=&s="
+   "충원 2차 합격자 발표": "https://enter.duksung.ac.kr/notice/view.php?bn=8258&m_type=&nPage=1&f=&s=",
+   "충원 4차 합격자 발표 공지(같은 목록)": "https://enter.duksung.ac.kr/notice/view.php?bn=8296&m_type=&nPage=1&f=&s="
   },
   "동덕여자대학교": {
    "수시 합격자 조회(수능최저 미반영)": "https://ipsi.dongduk.ac.kr/ipsi/contents/admhelper-notice.do?schM=view&id=92411",
@@ -321,7 +331,9 @@
   },
   "동양대학교": {
    "수시모집 합격자 발표 안내": "https://ipsi.dyu.ac.kr/information/information_01/?mod=document&uid=4146",
-   "수시모집 충원 합격자 발표 일정": "https://ipsi.dyu.ac.kr/information/information_01/?mod=document&uid=4149"
+   "수시모집 충원 합격자 발표 일정": "https://ipsi.dyu.ac.kr/information/information_01/?mod=document&uid=4149",
+   "충원합격자 발표(실시간)": "https://ipsi.dyu.ac.kr/information/information_01/?mod=document&uid=4162",
+   "충원합격자 발표(4차)": "https://ipsi.dyu.ac.kr/information/information_01/?mod=document&uid=4161"
   },
   "명지대학교": {
    "학생부종합 1단계 합격자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C1587343BDC14159917AAC50BA2EEEB9",
@@ -329,7 +341,8 @@
    "수시모집 합격자 안내사항(12.5)": "https://iphak.mju.ac.kr/pages/?p=9&b=B_1_1&bn=30969&m=read",
    "면접·실기 응시확인서(대상 아님)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=531BDB78CE8643829238FCDFC8D1CACC",
    "수시 합격자조회 및 문서등록(전체 전형, 12.21~)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=8A2F663D043D4BAF8CD5DDC062A66A7A",
-   "합격자조회 및 문서등록[충원2차](입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=FC3C337289BE4A0BADBF74E80B0D738D"
+   "합격자조회 및 문서등록[충원2차](입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=FC3C337289BE4A0BADBF74E80B0D738D",
+   "충원 3차 합격자조회(입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=0FF573FF776B401AA40A8FFC677FD00C"
   },
   "백석대학교": {
    "수시모집 합격자 조회(휴대폰 번호 필요)": "https://trs02.uwayapply.com/052JJOBV2577L5000001ON/login",
@@ -355,7 +368,9 @@
    "일반전형·기회균형 1단계 (11.20)": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=179642",
    "지역균형 1단계 (11.26)": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=179840",
    "수시 일반전형 음악대학 1단계 합격자 발표 공지": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=176612",
-   "수시모집 최종 합격자 발표 (12.17)": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=180884"
+   "수시모집 최종 합격자 발표 (12.17)": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=180884",
+   "2차 충원합격자 발표 공지": "https://admission.snu.ac.kr/undergraduate/notice?md=v&bbsidx=181358",
+   "2차 충원합격자 조회": "https://snuipsi.snu.ac.kr/world/admission/announce/login.action?examBussFg=U020100025&examYy=2027&locale="
   },
   "서울시립대학교": {
    "학생부종합 1단계": "https://trs01.uwayapply.com/038NK6BKAAL0000000T41D",
@@ -372,7 +387,9 @@
    "수시1차 합격자 발표(12.17)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=006B7287D05B459AB22CC3AE13561815",
    "수시2차 합격자 발표(12.17)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=7E5A0FD1483B4013BF4635BFA909AB22",
    "수시1차 합격자 발표(12.24~12.26)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5EDE45C0A0194352836E42FB967D842F",
-   "수시2차 합격자 발표(12.24~12.26)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E244CFDCF98747F7BC11F5E23AB168E6"
+   "수시2차 합격자 발표(12.24~12.26)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E244CFDCF98747F7BC11F5E23AB168E6",
+   "수시1차 새 회차(12.28 16시)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B436C2E8E2DA451A88761DD672411B3F",
+   "수시2차 새 회차(12.28 16시)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=7A4CEBC3F0AA4A289336752FB7814E83"
   },
   "성신여자대학교": {
    "실기/실적 일반학생 합격자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=D72EA700DEA541169FBE14FD7186D8B4",
@@ -403,7 +420,9 @@
    "수시모집 최종합격자 조회 및 문서등록(12.18)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=596CD67B4A7F469C9E2A5F86E896B704",
    "충원 일정 수정안내": "https://admission.sookmyung.ac.kr/admission/html/counsel/noticeView.asp?p_board_idx=54961",
    "[충원3차] 수시모집 최종합격자 조회 및 문서등록": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A3F5FFEB038B44F6A0CEEC781EB14EA4",
-   "[충원3차] 최종합격자 조회 공지": "https://admission.sookmyung.ac.kr/admission/html/counsel/noticeView.asp?p_board_idx=54974"
+   "[충원3차] 최종합격자 조회 공지": "https://admission.sookmyung.ac.kr/admission/html/counsel/noticeView.asp?p_board_idx=54974",
+   "충원 4차 공지": "https://admission.sookmyung.ac.kr/admission/html/counsel/noticeView.asp?p_board_idx=54981",
+   "충원 4차 합격자 조회": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=1DEDB6DCAF414BF184AD11C004C19262"
   },
   "숭실대학교": {
    "학생부종합·정보보호특기자 1단계": "https://iphak.ssu.ac.kr/board/notice_view.asp?flag=1&number=2346",
@@ -411,7 +430,8 @@
    "예체능우수인재전형 최초합격자 발표 공지": "https://admission.ssu.ac.kr/board/notice_view.asp?number=2335",
    "수시 최초합격자 발표(12.18)": "https://admission.ssu.ac.kr/board/notice_view.asp?number=2361",
    "수시 충원 2차 합격자 발표 공지": "https://iphak.ssu.ac.kr/board/notice_view.asp?flag=1&page=1&number=2372",
-   "수시 충원 2차 합격자 조회": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=BC4DE97A63914B4195E309BC3C1C0A2F"
+   "수시 충원 2차 합격자 조회": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=BC4DE97A63914B4195E309BC3C1C0A2F",
+   "충원 2차 공지": "https://admission.ssu.ac.kr/board/notice_view.asp?number=2372"
   },
   "안양대학교": {
    "수시 최종 합격자 발표": "https://trs03.uwayapply.com/0384K6BK8TAVVVVVVUONEE/login",
@@ -434,7 +454,9 @@
    "최초합격 조회(수시 모든 전형)": "https://trs01.uwayapply.com/052SJOBV2579PSFVVUOOO3/login",
    "수시 충원 3차 합격자 조회 및 등록 안내(공지)": "https://ipsi.yongin.ac.kr/susi/notice_view.do?id=6676",
    "수시 충원 3차 합격자 조회": "https://trs01.uwayapply.com/049SN30DR76EF3VVVUOOO3/login",
-   "충원 1~5차 일정 안내": "https://ipsi.yongin.ac.kr/susi/notice_view.do?id=6671"
+   "충원 1~5차 일정 안내": "https://ipsi.yongin.ac.kr/susi/notice_view.do?id=6671",
+   "충원 4차 공지": "https://ipsi.yongin.ac.kr/guidance/notice_view.do?id=6677",
+   "충원 4차 합격자 조회": "https://trs01.uwayapply.com/049SK42HD0SEF3VVVUOOO3/login"
   },
   "인천대학교": {
    "특기자 최초합격자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=2837D09E5EA94D178D5E69CCBB192329",
@@ -459,7 +481,8 @@
    "최초합격자 문서등록 목록(대상 아님)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=DF62696E6C",
    "평생학습자·특성화고졸재직자 문서등록(대상 아님)": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=60FC1B73E1",
    "3차 충원 합격 발표": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=AE816EF0EB2C4725A4D6C25834D6F4CC",
-   "3차 충원(평생학습자·재직자)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E62F14E33BEA492ABA94BEE56EFA5779"
+   "3차 충원(평생학습자·재직자)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=E62F14E33BEA492ABA94BEE56EFA5779",
+   "6차 충원 합격자 조회(입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=9D2E6715E0424E7BA2544B24CB734AE6"
   },
   "청주대학교": {
    "수시모집 합격자 발표": "https://trs02.uwayapply.com/0388K6BK7LSFVVVVVULPN4/login",
@@ -481,7 +504,8 @@
    "3차 충원 합격자 발표": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=C1FFBA8363",
    "4차 충원 합격자 발표 공지": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2028371&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0101",
    "4차 충원 합격자 발표": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=7A122438F8",
-   "5차(최종) 전화충원 일정 공지": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2028372&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0101"
+   "5차(최종) 전화충원 일정 공지": "https://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2028372&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0101",
+   "4차 충원 공지": "http://ipsi.cnu.ac.kr/_prog/_board/?mode=V&no=2028371&code=notice_faculty&site_dvs_cd=uadm&menu_dvs_cd=0101"
   },
   "한국교통대학교": {
    "학생부종합Ⅰ(항공서비스) 1단계": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=7BD1C427F9",
@@ -518,7 +542,8 @@
   "수원대학교": {
    "합격자 발표(면접/기회/고운/실기/농어촌/특성화고/재직자)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A31D2EEC5DB648079EFF87CF36F94959",
    "합격자 발표 안내(공지)": "https://ipsi.suwon.ac.kr/board/notice/read/6261",
-   "수시모집 합격자 발표 안내": "https://ipsi.suwon.ac.kr/board/notice/read/6466"
+   "수시모집 합격자 발표 안내": "https://ipsi.suwon.ac.kr/board/notice/read/6466",
+   "합격자 발표(충원5차, 입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=95CC64332FB247BAA90A0F17109AEB31"
   },
   "부산가톨릭대학교": {
    "수시모집 합격자 발표(전체 전형, 11.25 14시)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=4337B52B153C4D09B751518BF983217E",
@@ -533,7 +558,8 @@
    "전체전형 최초합격자 발표 공지(12.17 14시)": "https://enter.kku.ac.kr/notice/view.php?bn=7485&m_type=SUSI",
    "전체전형 최초합격자 조회(공지 바로가기)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=4B3CE566439D4490AA592F55B69F5BE1",
    "입학처 메뉴 합격자발표(옛 주소, 404)": "https://was1.kku.ac.kr/ipsi/anun/pass/susi1/pass_2025fl/index_login.jsp",
-   "수시모집 전체전형 최초합격자 발표": "https://enter.kku.ac.kr/notice/view.php?bn=7485"
+   "수시모집 전체전형 최초합격자 발표": "https://enter.kku.ac.kr/notice/view.php?bn=7485",
+   "5차 추가합격자 공지": "https://enter.kku.ac.kr/notice/view.php?bn=7595"
   },
   "우석대학교": {
    "수시 최초합격자 발표": "http://nwas.woosuk.ac.kr/module/index.do?menuSeq=6343",
@@ -551,12 +577,15 @@
    "수시 합격자 발표(일반 전형)": "https://ibsiweb.hongik.ac.kr/ss_pass_first.jsp",
    "수시모집 합격자 발표 및 등록안내": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?mode=view&articleNo=161658",
    "수시모집 추가합격자 발표 및 등록안내": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?mode=view&articleNo=161680",
-   "수시모집 장학생 발표(대상 아님)": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?mode=view&articleNo=161796"
+   "수시모집 장학생 발표(대상 아님)": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?mode=view&articleNo=161796",
+   "추가합격자 4차 발표 공지": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?mode=view&articleNo=162040",
+   "추가합격자 조회": "https://ibsiweb.hongik.ac.kr/ss_pass_choo.jsp"
   },
   "연세대학교(미래)": {
    "면접대상자 발표": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SI/27ss_interV_check.asp",
    "의예과 면접대상자 발표": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SI_Med/27ss_interV_check.asp",
-   "수시모집 합격자 발표(미래)": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SS00/27ss_pass_Check.asp"
+   "수시모집 합격자 발표(미래)": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SS00/27ss_pass_Check.asp",
+   "3차 충원 합격자 발표(최초~3차)": "https://yswa.yonsei.ac.kr/EXP/2027/SS/SS03XSD/27ss_pass_Check.asp"
   },
   "서울과학기술대학교": {
    "학생부종합 1단계": "https://trs02.uwayapply.com/052XJOBV25714HO000LPN4/login",
@@ -637,7 +666,8 @@
    "수시 합격자 발표 안내(미술, 체육)": "https://admission.swu.ac.kr/bbs/board.php?bo_table=notice&wr_id=29297",
    "수시모집 합격자 발표 및 등록 안내": "https://admission.swu.ac.kr/bbs/board.php?bo_table=notice&wr_id=29306",
    "최초합격 조회(수시 전 전형)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C777295620B6403EA74151E7772153EF",
-   "수시 충원 합격자 발표 및 등록 안내": "https://admission.swu.ac.kr/bbs/board.php?bo_table=notice&wr_id=29309"
+   "수시 충원 합격자 발표 및 등록 안내": "https://admission.swu.ac.kr/bbs/board.php?bo_table=notice&wr_id=29309",
+   "2차 충원 합격자 조회": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=1B4BF4A1803445F5AFCD547470E4532D"
   },
   "경희대학교": {
    "최초합격(기회균형Ⅰ·Ⅱ, 실기우수자)": "https://trs03.uwayapply.com/052QJOBV257CFQ7VVUQ7JO",
@@ -655,7 +685,8 @@
    "계약학과 수시2차 합격자 조회": "https://bcutis.bc.ac.kr/cont/contPass.do"
   },
   "한서대학교": {
-   "수시모집 합격자 조회 (11.20)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=DE26C2BEE1994890A716B2585114F52C"
+   "수시모집 합격자 조회 (11.20)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=DE26C2BEE1994890A716B2585114F52C",
+   "수시 합격 조회 및 등록(입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=1F3FD835D1AE4936A547F2773767DA87"
   },
   "한성대학교": {
    "수시모집 합격자 발표": "https://trs02.uwayapply.com/052YJOBV257BRH7VVUKC54/login",
@@ -714,7 +745,8 @@
    "합격자조회(mojipGb=352)": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=352&langGb=1&acsTkGb=",
    "수시 최초합격자 발표(전 전형, 12.17)": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59563",
    "수시모집 최초합격자 발표 및 온라인 문서등록 안내(12.17)": "https://admission.skku.edu/admission/html/rolling/pass.html",
-   "수시 4차 추가합격자 발표(mojipGb=357, 12.27)": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59576"
+   "수시 4차 추가합격자 발표(mojipGb=357, 12.27)": "https://admission.skku.edu/admission/html/rolling/noticeView.html?idx=59576",
+   "5차 추가합격자 발표(mojipGb=358)": "https://admin.skku.edu/hs/HSIHWebAnnounceAction.do?method=checkGigan&iphakYear=2027&mojipGb=358&langGb=1&acsTkGb="
   },
   "원광대학교": {
    "최종 합격자(종합 면접미실시·교과·실기·특기)": "https://trs02.uwayapply.com/052PJOBV257567O000RL5O/login",
@@ -766,7 +798,8 @@
    "수시 최초합격자": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=A9480EE009024CAA85030BAD34966AFF",
    "학생부종합 1단계": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=054F1C1B927C48D9867573A1358706C4",
    "수시 최초합격자 조회(문서등록)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=977EBB7C8FB54591BE54E597AD708300",
-   "3차 충원합격자 조회(12.26 20시 예정)": "https://ibsi.hannam.ac.kr/adms5/intro/index.asp"
+   "3차 충원합격자 조회(12.26 20시 예정)": "https://ibsi.hannam.ac.kr/adms5/intro/index.asp",
+   "5차 충원합격자 조회": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=EC4C24612E2B4C2CAEF48F59218FF7F2"
   },
   "평택대학교": {
    "수시 최초합격자": "https://trs01.uwayapply.com/038AK6BK8RP3VVVVVV5UH0/login",
@@ -778,7 +811,8 @@
    "학생부종합 1단계": "https://ipsi.dongguk.ac.kr/article/notice/detail/112351",
    "수시모집 합격자 발표 및 문서등록": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=C0D71D797931458F9370885B2CE726CB",
    "최초합격자 발표 공지": "https://ipsi.dongguk.ac.kr/article/notice/detail/112452",
-   "수시 충원합격자 발표 일정(1차 12.23 21시)": "https://ipsi.dongguk.ac.kr/article/notice/detail/112485"
+   "수시 충원합격자 발표 일정(1차 12.23 21시)": "https://ipsi.dongguk.ac.kr/article/notice/detail/112485",
+   "충원5차 합격자 발표(입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=B9B22477C1754C2A9CFAF3409C5040B4"
   },
   "한밭대학교": {
    "실기위주 최초합격": "https://www.hanbat.ac.kr/admission/",
@@ -879,7 +913,8 @@
   "부산외국어대학교": {
    "수시 합격자 확인하기": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=767F6E591741426D8E2EF1C7A0693886",
    "합격자 확인하기(입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=3CE155DBBF0D4AFF981BF6BAE986E9CE",
-   "합격자 확인하기(입학처 버튼, 12.27)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5D4ED294E9AA4042894F59EECC3DFD34"
+   "합격자 확인하기(입학처 버튼, 12.27)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=5D4ED294E9AA4042894F59EECC3DFD34",
+   "7차 추가합격자 발표(입학처 버튼)": "https://pims.jinhakapply.com/Pass/PassLogin.aspx?Code=221326EE45654BEEB75F2BE1ED86E8DC"
   },
   "청강문화산업대학": {
    "수시2차 면접전형 1차 심사 합격자 (12.2, 융합콘텐츠창작·게임)": "https://ipsi.ck.ac.kr/bbs/board.php?bo_table=notice&wr_id=900",
@@ -1013,7 +1048,8 @@
    "합격자 조회(공지 목록)": "http://ipsi.hansei.ac.kr/view.do?no=1096",
    "충원 합격자 조회(3차 충원 공지)": "https://trs02.uwayapply.com/049GNQ3C3ROF87VVVV1HU1/login",
    "충원 합격자 조회 및 문서등록 안내(4차 충원)": "http://ipsi.hansei.ac.kr/view.do?no=1096&pgMode=show&pstSn=31676",
-   "4차 충원 합격자 조회": "https://trs02.uwayapply.com/049GL2RPOHKF87VVVV1HU1/login"
+   "4차 충원 합격자 조회": "https://trs02.uwayapply.com/049GL2RPOHKF87VVVV1HU1/login",
+   "5차 충원 합격자 조회": "https://trs02.uwayapply.com/049GIBK7D7GF87VVVV1HU1/login"
   },
   "예원예술대학교": {
    "합격자조회": "https://old.yewon.ac.kr/Pass/",
@@ -1021,7 +1057,8 @@
   },
   "계원예술대학교": {
    "합격자발표/고지서출력(수시2차 12.18 14시 예정)": "https://ipsi.kaywon.ac.kr/CmsHome/susi09_06.aspx",
-   "수시2차 합격자 발표(12.18 14시 예정)": "https://ipsi.kaywon.ac.kr/CmsHome/susi09_06.aspx"
+   "수시2차 합격자 발표(12.18 14시 예정)": "https://ipsi.kaywon.ac.kr/CmsHome/susi09_06.aspx",
+   "수시2차 합격자 발표 목록": "https://pims.jinhakapply.com/Pass/PassList.aspx?Code=534BCFBA02"
   },
   "동아방송예술대학교": {
    "수시 합격자발표 조회 및 고지서 출력": "https://wmw.dima.ac.kr/ipsi/_hak/hap/"
@@ -1043,14 +1080,19 @@
    "수시 최초합격자 발표(12.18)": "https://trs02.uwayapply.com/052GJOBV257BS9VVVV1HU1/login",
    "최초합격자 확인 및 등록": "https://trs02.uwayapply.com/052QJOBV24RTLI7VVUQ7JO/login",
    "3차 추가합격자 발표": "https://trs02.uwayapply.com/049GNQ3C3ROV2FVVVV1HU1/login",
-   "4차 추가합격자 발표(입학처 버튼)": "https://trs02.uwayapply.com/049GL2RPOHKV2FVVVV1HU1/login"
+   "4차 추가합격자 발표(입학처 버튼)": "https://trs02.uwayapply.com/049GL2RPOHKV2FVVVV1HU1/login",
+   "5차 추가합격자 조회": "https://trs02.uwayapply.com/049GIBK7D7GV2FVVVV1HU1/login"
   },
   "강원대학교": {
    "수시 최초합격자 발표(춘천·강릉원주·삼척 통합 화면)": "https://trs01.uwayapply.com/038OK6E4BVMNVVVVVV5LFN?gb=20261208111450",
    "수시 충원3차 합격자 발표(통합 화면)": "https://trs01.uwayapply.com/038OK6E4BVMNVVVVVV5LFN?gb=20261208111450",
    "(춘천) 충원3차": "https://trs01.uwayapply.com/048IIVV5G24GEBVVVV032C/login",
    "(강릉·원주) 충원3차": "https://trs01.uwayapply.com/048GJUODRISGEFVVVV1HU1/login",
-   "(삼척·도계) 충원3차": "https://trs01.uwayapply.com/048HJFBPLQGGEC00001GKC/login"
+   "(삼척·도계) 충원3차": "https://trs01.uwayapply.com/048HJFBPLQGGEC00001GKC/login",
+   "충원4차 통합조회": "https://trs01.uwayapply.com/038OK6E4BVMNVVVVVV5LFN?gb=20261225110128",
+   "충원4차(춘천)": "https://trs01.uwayapply.com/049IKM18UDA875VVVV032C",
+   "충원4차(강릉·원주)": "https://trs01.uwayapply.com/049GNV7IR3S877VVVV1HU1",
+   "충원4차(삼척·도계)": "https://trs01.uwayapply.com/049HNKV5CJK87600001GKC"
   },
   "전주교육대학교": {
    "수시모집 합격자 발표 조회(12.18 13:00)": "https://jnue.koedu.ac.kr/PASS_INFO"
