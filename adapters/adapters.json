@@ -15337,7 +15337,7 @@
     {
      "match": "regex",
      "text": null,
-     "pattern": "(?:충원\\s*)?(?:예비|후보)\\s*(?:번호|순위|순번)?\\s*[:：]?\\s*(\\d+)",
+     "pattern": "예비\\s*번호\\s*[:：]?\\s*(\\d+)\\s*번",
      "result": "waitlist",
      "capture": true
     },
@@ -15373,7 +15373,7 @@
      "match": "regex",
      "text": null,
      "pattern": "불합격|아쉽게도|합격자\\s*명단에\\s*없",
-     "result": "no_match",
+     "result": "fail",
      "capture": false
     }
    ]
